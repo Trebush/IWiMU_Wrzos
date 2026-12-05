@@ -78,6 +78,39 @@ def wnioskuj_wstecz(baza, cel, fakty, zapytaj, slad=None, powod=None):
     return None
 
 
+def opisz_regule(regula):
+    """Zapisuje przesłanki i wniosek reguły w czytelnej postaci."""
+    warunki = " ORAZ ".join(
+        f"{atrybut} {op} {wartosc!r}"
+        for atrybut, op, wartosc in regula["jesli"]
+    )
+    atrybut, wartosc = regula["to"]
+    return f"{regula['id']}: JEŚLI {warunki} TO {atrybut} = {wartosc!r}"
+
+
+def wyjasnij_jak(baza, slad):
+    """Zwraca numerowane kroki rzeczywistego śladu wraz z metaforami."""
+    po_id = {regula["id"]: regula for regula in baza["reguly"]}
+    kroki = []
+    for nr, id_reguly in enumerate(slad, start=1):
+        regula = po_id[id_reguly]
+        kroki.append(
+            f"{nr}. {opisz_regule(regula)}\n"
+            f"   → {regula.get('metafora', 'Brak opisu reguły.')}"
+        )
+    return kroki
+
+
+def coto(baza, slad):
+    """Zwraca ostatni dostępny opis decyzji w śladzie albo pusty tekst."""
+    po_id = {regula["id"]: regula for regula in baza["reguly"]}
+    for id_reguly in reversed(slad):
+        opis = po_id[id_reguly].get("coto")
+        if opis:
+            return opis
+    return ""
+
+
 def zapytaj_konsola(baza):
     """Pytanie w konsoli. Sprawdza odpowiedź, bo literówka („Tak”, „popoludnie”) dałaby ciche None."""
     def zapytaj(atrybut, powod):
@@ -85,7 +118,17 @@ def zapytaj_konsola(baza):
         podpowiedz = f" ({'/'.join(opis['wartosci'])})" if "wartosci" in opis else ""
         minimum, maksimum = opis.get("zakres", (opis.get("min"), opis.get("max")))
         while True:
-            odp = input(f"{opis.get('pytanie', atrybut)}{podpowiedz} ").strip()
+            odp = input(
+                f"{opis.get('pytanie', atrybut)}{podpowiedz} (? = dlaczego pytam) "
+            ).strip()
+            if odp == "?":
+                if powod is None:
+                    print(f"Pytam, aby ustalić wartość atrybutu {atrybut!r} potrzebną do konsultacji.")
+                else:
+                    print("Pytam, bo sprawdzam regułę:", opisz_regule(powod))
+                    if powod.get("metafora"):
+                        print("   →", powod["metafora"])
+                continue
             if opis.get("typ") == "liczba":
                 try:
                     liczba = float(odp.replace(",", "."))
@@ -124,8 +167,18 @@ if __name__ == "__main__":
     print("=== Wnioskowanie w przód ===")
     fakty, slad = wnioskuj_w_przod(baza, FAKTY)
     print("Wynik:", fakty.get(cel), "| reguły:", " -> ".join(slad))
+    print("Jak do tego doszedłem?")
+    for krok in wyjasnij_jak(baza, slad):
+        print(krok)
+    if coto(baza, slad):
+        print("Co to jest?", coto(baza, slad))
 
     print("\n=== Wnioskowanie wstecz ===")
     slad = []
     print("Polecam:", wnioskuj_wstecz(baza, cel, {}, zapytaj_konsola(baza), slad))
     print("Reguły:", " -> ".join(slad))
+    print("Jak do tego doszedłem?")
+    for krok in wyjasnij_jak(baza, slad):
+        print(krok)
+    if coto(baza, slad):
+        print("Co to jest?", coto(baza, slad))
