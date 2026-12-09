@@ -1,0 +1,122 @@
+{
+  "baza": "moja dziedzina.json",
+  "sha256_bazy": "307b735dda59901eea6b1cb220dcd2508d1ab2cd69e96f5793fca3de99462296",
+  "nazwa_systemu": "System wspomagający wybór rasy w World of Warcraft (Retail)",
+  "cel": "rasa",
+  "wejscia": [
+    "frakcja",
+    "klimat",
+    "motyw",
+    "preferencja",
+    "liczba_form_rasowych"
+  ],
+  "kolumny_techniczne": [
+    "sample_id",
+    "label_source"
+  ],
+  "label_source": "rule_engine",
+  "metoda": "Pełna enumeracja iloczynu kartezjańskiego domen wejść.",
+  "kolejnosc": "Kolejność atrybutów i wartości w JSON, liczby rosnąco.",
+  "domena_liczbowa": "Wszystkie liczby całkowite w zadeklarowanych zakresach domkniętych.",
+  "szum": 0.0,
+  "seed": 42,
+  "znaczenie_seed": "Ziarno podziału warstwowego. Enumeracja danych jest deterministyczna.",
+  "wszystkie_kombinacje": 1536,
+  "liczba_wierszy": 672,
+  "liczba_luk": 864,
+  "liczba_klas": 14,
+  "sample_id": "Numer w pełnej enumeracji od 1. Brakujące numery odpowiadają lukom.",
+  "zapis_luk": "Osobny luki.json, bez nadawania etykiety przypadkom bez decyzji.",
+  "test_size": 0.5,
+  "uzasadnienie_podzialu": "Zachowano wcześniejszy podział 50/50. Nowe grupy rozdzielono warstwowo bez przenoszenia wcześniejszych ID.",
+  "test_odlozony_do": "Z6",
+  "ograniczenie_liczebnosci": "Pełna enumeracja daje 672 różnych wejść z decyzją. Klasy mają od 24 do 72 unikatowych przypadków.",
+  "min_10_niezaleznych_na_klase": true,
+  "znaczenie_niezaleznosci": "Różne wektory pięciu wejść, bez duplikatów. Dane syntetyczne, nie niezależne obserwacje graczy.",
+  "liczebnosci_klas": {
+    "Człowiek": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Dracthyr": {
+      "wszystkie": 72,
+      "unikalne": 72,
+      "trening": 36,
+      "test": 36
+    },
+    "Draenei": {
+      "wszystkie": 24,
+      "unikalne": 24,
+      "trening": 12,
+      "test": 12
+    },
+    "Gnom": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Goblin": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Krasnolud": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Krwawy Elf": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Nieumarły": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Nocny Elf": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Ork": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Pandaren": {
+      "wszystkie": 72,
+      "unikalne": 72,
+      "trening": 36,
+      "test": 36
+    },
+    "Tauren": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Troll": {
+      "wszystkie": 48,
+      "unikalne": 48,
+      "trening": 24,
+      "test": 24
+    },
+    "Worgen": {
+      "wszystkie": 24,
+      "unikalne": 24,
+      "trening": 12,
+      "test": 12
+    }
+  }
+}

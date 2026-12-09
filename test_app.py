@@ -21,8 +21,9 @@ class TestAplikacji(unittest.TestCase):
         self.assertFalse(any(s.value.startswith("Polecam:") for s in self.app.success))
         self.assertEqual(len(self.app.info), 0)
         self.assertEqual(len(self.app.sidebar.error), 0)
-        self.assertEqual(len(self.app.sidebar.warning), 0)
-        self.assertEqual(self.app.sidebar.success[0].value, "Nie wykryto problemów.")
+        # Reguły uzupełniające zawierają mniej przesłanek przy tym samym wniosku.
+        self.assertEqual(len(self.app.sidebar.warning), 16)
+        self.assertTrue(all("pochłaniana" in w.value for w in self.app.sidebar.warning))
 
     def test_czlowiek_z_danych_domyslnych(self):
         self.app.button[0].click().run()

@@ -1,0 +1,673 @@
+sample_id,frakcja,klimat,motyw,preferencja,liczba_form_rasowych,rasa,label_source
+1,Przymierze,Klasyczne fantasy,Miasta,Królestwo i rycerstwo,1,Człowiek,rule_engine
+2,Przymierze,Klasyczne fantasy,Miasta,Królestwo i rycerstwo,2,Człowiek,rule_engine
+3,Przymierze,Klasyczne fantasy,Miasta,Wynalazki,1,Gnom,rule_engine
+4,Przymierze,Klasyczne fantasy,Miasta,Wynalazki,2,Gnom,rule_engine
+5,Przymierze,Klasyczne fantasy,Miasta,Górskie klany,1,Krasnolud,rule_engine
+6,Przymierze,Klasyczne fantasy,Miasta,Górskie klany,2,Krasnolud,rule_engine
+7,Przymierze,Klasyczne fantasy,Miasta,Nocne lasy,1,Nocny Elf,rule_engine
+8,Przymierze,Klasyczne fantasy,Miasta,Nocne lasy,2,Nocny Elf,rule_engine
+9,Przymierze,Klasyczne fantasy,Miasta,Sztuki walki,1,Pandaren,rule_engine
+11,Przymierze,Klasyczne fantasy,Miasta,Światłość,1,Draenei,rule_engine
+14,Przymierze,Klasyczne fantasy,Miasta,Wilkołak,2,Worgen,rule_engine
+16,Przymierze,Klasyczne fantasy,Miasta,Smok,2,Dracthyr,rule_engine
+33,Przymierze,Klasyczne fantasy,Góry/lasy,Królestwo i rycerstwo,1,Człowiek,rule_engine
+34,Przymierze,Klasyczne fantasy,Góry/lasy,Królestwo i rycerstwo,2,Człowiek,rule_engine
+35,Przymierze,Klasyczne fantasy,Góry/lasy,Wynalazki,1,Gnom,rule_engine
+36,Przymierze,Klasyczne fantasy,Góry/lasy,Wynalazki,2,Gnom,rule_engine
+37,Przymierze,Klasyczne fantasy,Góry/lasy,Górskie klany,1,Krasnolud,rule_engine
+38,Przymierze,Klasyczne fantasy,Góry/lasy,Górskie klany,2,Krasnolud,rule_engine
+39,Przymierze,Klasyczne fantasy,Góry/lasy,Nocne lasy,1,Nocny Elf,rule_engine
+40,Przymierze,Klasyczne fantasy,Góry/lasy,Nocne lasy,2,Nocny Elf,rule_engine
+41,Przymierze,Klasyczne fantasy,Góry/lasy,Sztuki walki,1,Pandaren,rule_engine
+43,Przymierze,Klasyczne fantasy,Góry/lasy,Światłość,1,Draenei,rule_engine
+46,Przymierze,Klasyczne fantasy,Góry/lasy,Wilkołak,2,Worgen,rule_engine
+48,Przymierze,Klasyczne fantasy,Góry/lasy,Smok,2,Dracthyr,rule_engine
+65,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Królestwo i rycerstwo,1,Człowiek,rule_engine
+66,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Królestwo i rycerstwo,2,Człowiek,rule_engine
+67,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Wynalazki,1,Gnom,rule_engine
+68,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Wynalazki,2,Gnom,rule_engine
+69,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Górskie klany,1,Krasnolud,rule_engine
+70,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Górskie klany,2,Krasnolud,rule_engine
+71,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Nocne lasy,1,Nocny Elf,rule_engine
+72,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Nocne lasy,2,Nocny Elf,rule_engine
+73,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Sztuki walki,1,Pandaren,rule_engine
+75,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Światłość,1,Draenei,rule_engine
+78,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Wilkołak,2,Worgen,rule_engine
+80,Przymierze,Klasyczne fantasy,Wojownicze plemiona,Smok,2,Dracthyr,rule_engine
+97,Przymierze,Klasyczne fantasy,Duchowość,Królestwo i rycerstwo,1,Człowiek,rule_engine
+98,Przymierze,Klasyczne fantasy,Duchowość,Królestwo i rycerstwo,2,Człowiek,rule_engine
+99,Przymierze,Klasyczne fantasy,Duchowość,Wynalazki,1,Gnom,rule_engine
+100,Przymierze,Klasyczne fantasy,Duchowość,Wynalazki,2,Gnom,rule_engine
+101,Przymierze,Klasyczne fantasy,Duchowość,Górskie klany,1,Krasnolud,rule_engine
+102,Przymierze,Klasyczne fantasy,Duchowość,Górskie klany,2,Krasnolud,rule_engine
+103,Przymierze,Klasyczne fantasy,Duchowość,Nocne lasy,1,Nocny Elf,rule_engine
+104,Przymierze,Klasyczne fantasy,Duchowość,Nocne lasy,2,Nocny Elf,rule_engine
+105,Przymierze,Klasyczne fantasy,Duchowość,Sztuki walki,1,Pandaren,rule_engine
+107,Przymierze,Klasyczne fantasy,Duchowość,Światłość,1,Draenei,rule_engine
+110,Przymierze,Klasyczne fantasy,Duchowość,Wilkołak,2,Worgen,rule_engine
+112,Przymierze,Klasyczne fantasy,Duchowość,Smok,2,Dracthyr,rule_engine
+129,Przymierze,Klasyczne fantasy,Mrok/magia,Królestwo i rycerstwo,1,Człowiek,rule_engine
+130,Przymierze,Klasyczne fantasy,Mrok/magia,Królestwo i rycerstwo,2,Człowiek,rule_engine
+131,Przymierze,Klasyczne fantasy,Mrok/magia,Wynalazki,1,Gnom,rule_engine
+132,Przymierze,Klasyczne fantasy,Mrok/magia,Wynalazki,2,Gnom,rule_engine
+133,Przymierze,Klasyczne fantasy,Mrok/magia,Górskie klany,1,Krasnolud,rule_engine
+134,Przymierze,Klasyczne fantasy,Mrok/magia,Górskie klany,2,Krasnolud,rule_engine
+135,Przymierze,Klasyczne fantasy,Mrok/magia,Nocne lasy,1,Nocny Elf,rule_engine
+136,Przymierze,Klasyczne fantasy,Mrok/magia,Nocne lasy,2,Nocny Elf,rule_engine
+137,Przymierze,Klasyczne fantasy,Mrok/magia,Sztuki walki,1,Pandaren,rule_engine
+139,Przymierze,Klasyczne fantasy,Mrok/magia,Światłość,1,Draenei,rule_engine
+142,Przymierze,Klasyczne fantasy,Mrok/magia,Wilkołak,2,Worgen,rule_engine
+144,Przymierze,Klasyczne fantasy,Mrok/magia,Smok,2,Dracthyr,rule_engine
+161,Przymierze,Klasyczne fantasy,Technika/smoki,Królestwo i rycerstwo,1,Człowiek,rule_engine
+162,Przymierze,Klasyczne fantasy,Technika/smoki,Królestwo i rycerstwo,2,Człowiek,rule_engine
+163,Przymierze,Klasyczne fantasy,Technika/smoki,Wynalazki,1,Gnom,rule_engine
+164,Przymierze,Klasyczne fantasy,Technika/smoki,Wynalazki,2,Gnom,rule_engine
+165,Przymierze,Klasyczne fantasy,Technika/smoki,Górskie klany,1,Krasnolud,rule_engine
+166,Przymierze,Klasyczne fantasy,Technika/smoki,Górskie klany,2,Krasnolud,rule_engine
+167,Przymierze,Klasyczne fantasy,Technika/smoki,Nocne lasy,1,Nocny Elf,rule_engine
+168,Przymierze,Klasyczne fantasy,Technika/smoki,Nocne lasy,2,Nocny Elf,rule_engine
+169,Przymierze,Klasyczne fantasy,Technika/smoki,Sztuki walki,1,Pandaren,rule_engine
+171,Przymierze,Klasyczne fantasy,Technika/smoki,Światłość,1,Draenei,rule_engine
+174,Przymierze,Klasyczne fantasy,Technika/smoki,Wilkołak,2,Worgen,rule_engine
+176,Przymierze,Klasyczne fantasy,Technika/smoki,Smok,2,Dracthyr,rule_engine
+193,Przymierze,Nietypowe pochodzenie,Miasta,Królestwo i rycerstwo,1,Człowiek,rule_engine
+194,Przymierze,Nietypowe pochodzenie,Miasta,Królestwo i rycerstwo,2,Człowiek,rule_engine
+195,Przymierze,Nietypowe pochodzenie,Miasta,Wynalazki,1,Gnom,rule_engine
+196,Przymierze,Nietypowe pochodzenie,Miasta,Wynalazki,2,Gnom,rule_engine
+197,Przymierze,Nietypowe pochodzenie,Miasta,Górskie klany,1,Krasnolud,rule_engine
+198,Przymierze,Nietypowe pochodzenie,Miasta,Górskie klany,2,Krasnolud,rule_engine
+199,Przymierze,Nietypowe pochodzenie,Miasta,Nocne lasy,1,Nocny Elf,rule_engine
+200,Przymierze,Nietypowe pochodzenie,Miasta,Nocne lasy,2,Nocny Elf,rule_engine
+201,Przymierze,Nietypowe pochodzenie,Miasta,Sztuki walki,1,Pandaren,rule_engine
+203,Przymierze,Nietypowe pochodzenie,Miasta,Światłość,1,Draenei,rule_engine
+206,Przymierze,Nietypowe pochodzenie,Miasta,Wilkołak,2,Worgen,rule_engine
+208,Przymierze,Nietypowe pochodzenie,Miasta,Smok,2,Dracthyr,rule_engine
+225,Przymierze,Nietypowe pochodzenie,Góry/lasy,Królestwo i rycerstwo,1,Człowiek,rule_engine
+226,Przymierze,Nietypowe pochodzenie,Góry/lasy,Królestwo i rycerstwo,2,Człowiek,rule_engine
+227,Przymierze,Nietypowe pochodzenie,Góry/lasy,Wynalazki,1,Gnom,rule_engine
+228,Przymierze,Nietypowe pochodzenie,Góry/lasy,Wynalazki,2,Gnom,rule_engine
+229,Przymierze,Nietypowe pochodzenie,Góry/lasy,Górskie klany,1,Krasnolud,rule_engine
+230,Przymierze,Nietypowe pochodzenie,Góry/lasy,Górskie klany,2,Krasnolud,rule_engine
+231,Przymierze,Nietypowe pochodzenie,Góry/lasy,Nocne lasy,1,Nocny Elf,rule_engine
+232,Przymierze,Nietypowe pochodzenie,Góry/lasy,Nocne lasy,2,Nocny Elf,rule_engine
+233,Przymierze,Nietypowe pochodzenie,Góry/lasy,Sztuki walki,1,Pandaren,rule_engine
+235,Przymierze,Nietypowe pochodzenie,Góry/lasy,Światłość,1,Draenei,rule_engine
+238,Przymierze,Nietypowe pochodzenie,Góry/lasy,Wilkołak,2,Worgen,rule_engine
+240,Przymierze,Nietypowe pochodzenie,Góry/lasy,Smok,2,Dracthyr,rule_engine
+257,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Królestwo i rycerstwo,1,Człowiek,rule_engine
+258,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Królestwo i rycerstwo,2,Człowiek,rule_engine
+259,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Wynalazki,1,Gnom,rule_engine
+260,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Wynalazki,2,Gnom,rule_engine
+261,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Górskie klany,1,Krasnolud,rule_engine
+262,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Górskie klany,2,Krasnolud,rule_engine
+263,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Nocne lasy,1,Nocny Elf,rule_engine
+264,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Nocne lasy,2,Nocny Elf,rule_engine
+265,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Sztuki walki,1,Pandaren,rule_engine
+267,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Światłość,1,Draenei,rule_engine
+270,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Wilkołak,2,Worgen,rule_engine
+272,Przymierze,Nietypowe pochodzenie,Wojownicze plemiona,Smok,2,Dracthyr,rule_engine
+289,Przymierze,Nietypowe pochodzenie,Duchowość,Królestwo i rycerstwo,1,Człowiek,rule_engine
+290,Przymierze,Nietypowe pochodzenie,Duchowość,Królestwo i rycerstwo,2,Człowiek,rule_engine
+291,Przymierze,Nietypowe pochodzenie,Duchowość,Wynalazki,1,Gnom,rule_engine
+292,Przymierze,Nietypowe pochodzenie,Duchowość,Wynalazki,2,Gnom,rule_engine
+293,Przymierze,Nietypowe pochodzenie,Duchowość,Górskie klany,1,Krasnolud,rule_engine
+294,Przymierze,Nietypowe pochodzenie,Duchowość,Górskie klany,2,Krasnolud,rule_engine
+295,Przymierze,Nietypowe pochodzenie,Duchowość,Nocne lasy,1,Nocny Elf,rule_engine
+296,Przymierze,Nietypowe pochodzenie,Duchowość,Nocne lasy,2,Nocny Elf,rule_engine
+297,Przymierze,Nietypowe pochodzenie,Duchowość,Sztuki walki,1,Pandaren,rule_engine
+299,Przymierze,Nietypowe pochodzenie,Duchowość,Światłość,1,Draenei,rule_engine
+302,Przymierze,Nietypowe pochodzenie,Duchowość,Wilkołak,2,Worgen,rule_engine
+304,Przymierze,Nietypowe pochodzenie,Duchowość,Smok,2,Dracthyr,rule_engine
+321,Przymierze,Nietypowe pochodzenie,Mrok/magia,Królestwo i rycerstwo,1,Człowiek,rule_engine
+322,Przymierze,Nietypowe pochodzenie,Mrok/magia,Królestwo i rycerstwo,2,Człowiek,rule_engine
+323,Przymierze,Nietypowe pochodzenie,Mrok/magia,Wynalazki,1,Gnom,rule_engine
+324,Przymierze,Nietypowe pochodzenie,Mrok/magia,Wynalazki,2,Gnom,rule_engine
+325,Przymierze,Nietypowe pochodzenie,Mrok/magia,Górskie klany,1,Krasnolud,rule_engine
+326,Przymierze,Nietypowe pochodzenie,Mrok/magia,Górskie klany,2,Krasnolud,rule_engine
+327,Przymierze,Nietypowe pochodzenie,Mrok/magia,Nocne lasy,1,Nocny Elf,rule_engine
+328,Przymierze,Nietypowe pochodzenie,Mrok/magia,Nocne lasy,2,Nocny Elf,rule_engine
+329,Przymierze,Nietypowe pochodzenie,Mrok/magia,Sztuki walki,1,Pandaren,rule_engine
+331,Przymierze,Nietypowe pochodzenie,Mrok/magia,Światłość,1,Draenei,rule_engine
+334,Przymierze,Nietypowe pochodzenie,Mrok/magia,Wilkołak,2,Worgen,rule_engine
+336,Przymierze,Nietypowe pochodzenie,Mrok/magia,Smok,2,Dracthyr,rule_engine
+353,Przymierze,Nietypowe pochodzenie,Technika/smoki,Królestwo i rycerstwo,1,Człowiek,rule_engine
+354,Przymierze,Nietypowe pochodzenie,Technika/smoki,Królestwo i rycerstwo,2,Człowiek,rule_engine
+355,Przymierze,Nietypowe pochodzenie,Technika/smoki,Wynalazki,1,Gnom,rule_engine
+356,Przymierze,Nietypowe pochodzenie,Technika/smoki,Wynalazki,2,Gnom,rule_engine
+357,Przymierze,Nietypowe pochodzenie,Technika/smoki,Górskie klany,1,Krasnolud,rule_engine
+358,Przymierze,Nietypowe pochodzenie,Technika/smoki,Górskie klany,2,Krasnolud,rule_engine
+359,Przymierze,Nietypowe pochodzenie,Technika/smoki,Nocne lasy,1,Nocny Elf,rule_engine
+360,Przymierze,Nietypowe pochodzenie,Technika/smoki,Nocne lasy,2,Nocny Elf,rule_engine
+361,Przymierze,Nietypowe pochodzenie,Technika/smoki,Sztuki walki,1,Pandaren,rule_engine
+363,Przymierze,Nietypowe pochodzenie,Technika/smoki,Światłość,1,Draenei,rule_engine
+366,Przymierze,Nietypowe pochodzenie,Technika/smoki,Wilkołak,2,Worgen,rule_engine
+368,Przymierze,Nietypowe pochodzenie,Technika/smoki,Smok,2,Dracthyr,rule_engine
+385,Przymierze,Tradycja i natura,Miasta,Królestwo i rycerstwo,1,Człowiek,rule_engine
+386,Przymierze,Tradycja i natura,Miasta,Królestwo i rycerstwo,2,Człowiek,rule_engine
+387,Przymierze,Tradycja i natura,Miasta,Wynalazki,1,Gnom,rule_engine
+388,Przymierze,Tradycja i natura,Miasta,Wynalazki,2,Gnom,rule_engine
+389,Przymierze,Tradycja i natura,Miasta,Górskie klany,1,Krasnolud,rule_engine
+390,Przymierze,Tradycja i natura,Miasta,Górskie klany,2,Krasnolud,rule_engine
+391,Przymierze,Tradycja i natura,Miasta,Nocne lasy,1,Nocny Elf,rule_engine
+392,Przymierze,Tradycja i natura,Miasta,Nocne lasy,2,Nocny Elf,rule_engine
+393,Przymierze,Tradycja i natura,Miasta,Sztuki walki,1,Pandaren,rule_engine
+395,Przymierze,Tradycja i natura,Miasta,Światłość,1,Draenei,rule_engine
+398,Przymierze,Tradycja i natura,Miasta,Wilkołak,2,Worgen,rule_engine
+400,Przymierze,Tradycja i natura,Miasta,Smok,2,Dracthyr,rule_engine
+417,Przymierze,Tradycja i natura,Góry/lasy,Królestwo i rycerstwo,1,Człowiek,rule_engine
+418,Przymierze,Tradycja i natura,Góry/lasy,Królestwo i rycerstwo,2,Człowiek,rule_engine
+419,Przymierze,Tradycja i natura,Góry/lasy,Wynalazki,1,Gnom,rule_engine
+420,Przymierze,Tradycja i natura,Góry/lasy,Wynalazki,2,Gnom,rule_engine
+421,Przymierze,Tradycja i natura,Góry/lasy,Górskie klany,1,Krasnolud,rule_engine
+422,Przymierze,Tradycja i natura,Góry/lasy,Górskie klany,2,Krasnolud,rule_engine
+423,Przymierze,Tradycja i natura,Góry/lasy,Nocne lasy,1,Nocny Elf,rule_engine
+424,Przymierze,Tradycja i natura,Góry/lasy,Nocne lasy,2,Nocny Elf,rule_engine
+425,Przymierze,Tradycja i natura,Góry/lasy,Sztuki walki,1,Pandaren,rule_engine
+427,Przymierze,Tradycja i natura,Góry/lasy,Światłość,1,Draenei,rule_engine
+430,Przymierze,Tradycja i natura,Góry/lasy,Wilkołak,2,Worgen,rule_engine
+432,Przymierze,Tradycja i natura,Góry/lasy,Smok,2,Dracthyr,rule_engine
+449,Przymierze,Tradycja i natura,Wojownicze plemiona,Królestwo i rycerstwo,1,Człowiek,rule_engine
+450,Przymierze,Tradycja i natura,Wojownicze plemiona,Królestwo i rycerstwo,2,Człowiek,rule_engine
+451,Przymierze,Tradycja i natura,Wojownicze plemiona,Wynalazki,1,Gnom,rule_engine
+452,Przymierze,Tradycja i natura,Wojownicze plemiona,Wynalazki,2,Gnom,rule_engine
+453,Przymierze,Tradycja i natura,Wojownicze plemiona,Górskie klany,1,Krasnolud,rule_engine
+454,Przymierze,Tradycja i natura,Wojownicze plemiona,Górskie klany,2,Krasnolud,rule_engine
+455,Przymierze,Tradycja i natura,Wojownicze plemiona,Nocne lasy,1,Nocny Elf,rule_engine
+456,Przymierze,Tradycja i natura,Wojownicze plemiona,Nocne lasy,2,Nocny Elf,rule_engine
+457,Przymierze,Tradycja i natura,Wojownicze plemiona,Sztuki walki,1,Pandaren,rule_engine
+459,Przymierze,Tradycja i natura,Wojownicze plemiona,Światłość,1,Draenei,rule_engine
+462,Przymierze,Tradycja i natura,Wojownicze plemiona,Wilkołak,2,Worgen,rule_engine
+464,Przymierze,Tradycja i natura,Wojownicze plemiona,Smok,2,Dracthyr,rule_engine
+481,Przymierze,Tradycja i natura,Duchowość,Królestwo i rycerstwo,1,Człowiek,rule_engine
+482,Przymierze,Tradycja i natura,Duchowość,Królestwo i rycerstwo,2,Człowiek,rule_engine
+483,Przymierze,Tradycja i natura,Duchowość,Wynalazki,1,Gnom,rule_engine
+484,Przymierze,Tradycja i natura,Duchowość,Wynalazki,2,Gnom,rule_engine
+485,Przymierze,Tradycja i natura,Duchowość,Górskie klany,1,Krasnolud,rule_engine
+486,Przymierze,Tradycja i natura,Duchowość,Górskie klany,2,Krasnolud,rule_engine
+487,Przymierze,Tradycja i natura,Duchowość,Nocne lasy,1,Nocny Elf,rule_engine
+488,Przymierze,Tradycja i natura,Duchowość,Nocne lasy,2,Nocny Elf,rule_engine
+489,Przymierze,Tradycja i natura,Duchowość,Sztuki walki,1,Pandaren,rule_engine
+491,Przymierze,Tradycja i natura,Duchowość,Światłość,1,Draenei,rule_engine
+494,Przymierze,Tradycja i natura,Duchowość,Wilkołak,2,Worgen,rule_engine
+496,Przymierze,Tradycja i natura,Duchowość,Smok,2,Dracthyr,rule_engine
+513,Przymierze,Tradycja i natura,Mrok/magia,Królestwo i rycerstwo,1,Człowiek,rule_engine
+514,Przymierze,Tradycja i natura,Mrok/magia,Królestwo i rycerstwo,2,Człowiek,rule_engine
+515,Przymierze,Tradycja i natura,Mrok/magia,Wynalazki,1,Gnom,rule_engine
+516,Przymierze,Tradycja i natura,Mrok/magia,Wynalazki,2,Gnom,rule_engine
+517,Przymierze,Tradycja i natura,Mrok/magia,Górskie klany,1,Krasnolud,rule_engine
+518,Przymierze,Tradycja i natura,Mrok/magia,Górskie klany,2,Krasnolud,rule_engine
+519,Przymierze,Tradycja i natura,Mrok/magia,Nocne lasy,1,Nocny Elf,rule_engine
+520,Przymierze,Tradycja i natura,Mrok/magia,Nocne lasy,2,Nocny Elf,rule_engine
+521,Przymierze,Tradycja i natura,Mrok/magia,Sztuki walki,1,Pandaren,rule_engine
+523,Przymierze,Tradycja i natura,Mrok/magia,Światłość,1,Draenei,rule_engine
+526,Przymierze,Tradycja i natura,Mrok/magia,Wilkołak,2,Worgen,rule_engine
+528,Przymierze,Tradycja i natura,Mrok/magia,Smok,2,Dracthyr,rule_engine
+545,Przymierze,Tradycja i natura,Technika/smoki,Królestwo i rycerstwo,1,Człowiek,rule_engine
+546,Przymierze,Tradycja i natura,Technika/smoki,Królestwo i rycerstwo,2,Człowiek,rule_engine
+547,Przymierze,Tradycja i natura,Technika/smoki,Wynalazki,1,Gnom,rule_engine
+548,Przymierze,Tradycja i natura,Technika/smoki,Wynalazki,2,Gnom,rule_engine
+549,Przymierze,Tradycja i natura,Technika/smoki,Górskie klany,1,Krasnolud,rule_engine
+550,Przymierze,Tradycja i natura,Technika/smoki,Górskie klany,2,Krasnolud,rule_engine
+551,Przymierze,Tradycja i natura,Technika/smoki,Nocne lasy,1,Nocny Elf,rule_engine
+552,Przymierze,Tradycja i natura,Technika/smoki,Nocne lasy,2,Nocny Elf,rule_engine
+553,Przymierze,Tradycja i natura,Technika/smoki,Sztuki walki,1,Pandaren,rule_engine
+555,Przymierze,Tradycja i natura,Technika/smoki,Światłość,1,Draenei,rule_engine
+558,Przymierze,Tradycja i natura,Technika/smoki,Wilkołak,2,Worgen,rule_engine
+560,Przymierze,Tradycja i natura,Technika/smoki,Smok,2,Dracthyr,rule_engine
+577,Przymierze,"Mrok, magia, technika",Miasta,Królestwo i rycerstwo,1,Człowiek,rule_engine
+578,Przymierze,"Mrok, magia, technika",Miasta,Królestwo i rycerstwo,2,Człowiek,rule_engine
+579,Przymierze,"Mrok, magia, technika",Miasta,Wynalazki,1,Gnom,rule_engine
+580,Przymierze,"Mrok, magia, technika",Miasta,Wynalazki,2,Gnom,rule_engine
+581,Przymierze,"Mrok, magia, technika",Miasta,Górskie klany,1,Krasnolud,rule_engine
+582,Przymierze,"Mrok, magia, technika",Miasta,Górskie klany,2,Krasnolud,rule_engine
+583,Przymierze,"Mrok, magia, technika",Miasta,Nocne lasy,1,Nocny Elf,rule_engine
+584,Przymierze,"Mrok, magia, technika",Miasta,Nocne lasy,2,Nocny Elf,rule_engine
+585,Przymierze,"Mrok, magia, technika",Miasta,Sztuki walki,1,Pandaren,rule_engine
+587,Przymierze,"Mrok, magia, technika",Miasta,Światłość,1,Draenei,rule_engine
+590,Przymierze,"Mrok, magia, technika",Miasta,Wilkołak,2,Worgen,rule_engine
+592,Przymierze,"Mrok, magia, technika",Miasta,Smok,2,Dracthyr,rule_engine
+609,Przymierze,"Mrok, magia, technika",Góry/lasy,Królestwo i rycerstwo,1,Człowiek,rule_engine
+610,Przymierze,"Mrok, magia, technika",Góry/lasy,Królestwo i rycerstwo,2,Człowiek,rule_engine
+611,Przymierze,"Mrok, magia, technika",Góry/lasy,Wynalazki,1,Gnom,rule_engine
+612,Przymierze,"Mrok, magia, technika",Góry/lasy,Wynalazki,2,Gnom,rule_engine
+613,Przymierze,"Mrok, magia, technika",Góry/lasy,Górskie klany,1,Krasnolud,rule_engine
+614,Przymierze,"Mrok, magia, technika",Góry/lasy,Górskie klany,2,Krasnolud,rule_engine
+615,Przymierze,"Mrok, magia, technika",Góry/lasy,Nocne lasy,1,Nocny Elf,rule_engine
+616,Przymierze,"Mrok, magia, technika",Góry/lasy,Nocne lasy,2,Nocny Elf,rule_engine
+617,Przymierze,"Mrok, magia, technika",Góry/lasy,Sztuki walki,1,Pandaren,rule_engine
+619,Przymierze,"Mrok, magia, technika",Góry/lasy,Światłość,1,Draenei,rule_engine
+622,Przymierze,"Mrok, magia, technika",Góry/lasy,Wilkołak,2,Worgen,rule_engine
+624,Przymierze,"Mrok, magia, technika",Góry/lasy,Smok,2,Dracthyr,rule_engine
+641,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Królestwo i rycerstwo,1,Człowiek,rule_engine
+642,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Królestwo i rycerstwo,2,Człowiek,rule_engine
+643,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Wynalazki,1,Gnom,rule_engine
+644,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Wynalazki,2,Gnom,rule_engine
+645,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Górskie klany,1,Krasnolud,rule_engine
+646,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Górskie klany,2,Krasnolud,rule_engine
+647,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Nocne lasy,1,Nocny Elf,rule_engine
+648,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Nocne lasy,2,Nocny Elf,rule_engine
+649,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Sztuki walki,1,Pandaren,rule_engine
+651,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Światłość,1,Draenei,rule_engine
+654,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Wilkołak,2,Worgen,rule_engine
+656,Przymierze,"Mrok, magia, technika",Wojownicze plemiona,Smok,2,Dracthyr,rule_engine
+673,Przymierze,"Mrok, magia, technika",Duchowość,Królestwo i rycerstwo,1,Człowiek,rule_engine
+674,Przymierze,"Mrok, magia, technika",Duchowość,Królestwo i rycerstwo,2,Człowiek,rule_engine
+675,Przymierze,"Mrok, magia, technika",Duchowość,Wynalazki,1,Gnom,rule_engine
+676,Przymierze,"Mrok, magia, technika",Duchowość,Wynalazki,2,Gnom,rule_engine
+677,Przymierze,"Mrok, magia, technika",Duchowość,Górskie klany,1,Krasnolud,rule_engine
+678,Przymierze,"Mrok, magia, technika",Duchowość,Górskie klany,2,Krasnolud,rule_engine
+679,Przymierze,"Mrok, magia, technika",Duchowość,Nocne lasy,1,Nocny Elf,rule_engine
+680,Przymierze,"Mrok, magia, technika",Duchowość,Nocne lasy,2,Nocny Elf,rule_engine
+681,Przymierze,"Mrok, magia, technika",Duchowość,Sztuki walki,1,Pandaren,rule_engine
+683,Przymierze,"Mrok, magia, technika",Duchowość,Światłość,1,Draenei,rule_engine
+686,Przymierze,"Mrok, magia, technika",Duchowość,Wilkołak,2,Worgen,rule_engine
+688,Przymierze,"Mrok, magia, technika",Duchowość,Smok,2,Dracthyr,rule_engine
+705,Przymierze,"Mrok, magia, technika",Mrok/magia,Królestwo i rycerstwo,1,Człowiek,rule_engine
+706,Przymierze,"Mrok, magia, technika",Mrok/magia,Królestwo i rycerstwo,2,Człowiek,rule_engine
+707,Przymierze,"Mrok, magia, technika",Mrok/magia,Wynalazki,1,Gnom,rule_engine
+708,Przymierze,"Mrok, magia, technika",Mrok/magia,Wynalazki,2,Gnom,rule_engine
+709,Przymierze,"Mrok, magia, technika",Mrok/magia,Górskie klany,1,Krasnolud,rule_engine
+710,Przymierze,"Mrok, magia, technika",Mrok/magia,Górskie klany,2,Krasnolud,rule_engine
+711,Przymierze,"Mrok, magia, technika",Mrok/magia,Nocne lasy,1,Nocny Elf,rule_engine
+712,Przymierze,"Mrok, magia, technika",Mrok/magia,Nocne lasy,2,Nocny Elf,rule_engine
+713,Przymierze,"Mrok, magia, technika",Mrok/magia,Sztuki walki,1,Pandaren,rule_engine
+715,Przymierze,"Mrok, magia, technika",Mrok/magia,Światłość,1,Draenei,rule_engine
+718,Przymierze,"Mrok, magia, technika",Mrok/magia,Wilkołak,2,Worgen,rule_engine
+720,Przymierze,"Mrok, magia, technika",Mrok/magia,Smok,2,Dracthyr,rule_engine
+737,Przymierze,"Mrok, magia, technika",Technika/smoki,Królestwo i rycerstwo,1,Człowiek,rule_engine
+738,Przymierze,"Mrok, magia, technika",Technika/smoki,Królestwo i rycerstwo,2,Człowiek,rule_engine
+739,Przymierze,"Mrok, magia, technika",Technika/smoki,Wynalazki,1,Gnom,rule_engine
+740,Przymierze,"Mrok, magia, technika",Technika/smoki,Wynalazki,2,Gnom,rule_engine
+741,Przymierze,"Mrok, magia, technika",Technika/smoki,Górskie klany,1,Krasnolud,rule_engine
+742,Przymierze,"Mrok, magia, technika",Technika/smoki,Górskie klany,2,Krasnolud,rule_engine
+743,Przymierze,"Mrok, magia, technika",Technika/smoki,Nocne lasy,1,Nocny Elf,rule_engine
+744,Przymierze,"Mrok, magia, technika",Technika/smoki,Nocne lasy,2,Nocny Elf,rule_engine
+745,Przymierze,"Mrok, magia, technika",Technika/smoki,Sztuki walki,1,Pandaren,rule_engine
+747,Przymierze,"Mrok, magia, technika",Technika/smoki,Światłość,1,Draenei,rule_engine
+750,Przymierze,"Mrok, magia, technika",Technika/smoki,Wilkołak,2,Worgen,rule_engine
+752,Przymierze,"Mrok, magia, technika",Technika/smoki,Smok,2,Dracthyr,rule_engine
+785,Horda,Klasyczne fantasy,Miasta,Honorowe klany,1,Ork,rule_engine
+786,Horda,Klasyczne fantasy,Miasta,Honorowe klany,2,Ork,rule_engine
+787,Horda,Klasyczne fantasy,Miasta,Rytuały Loa,1,Troll,rule_engine
+788,Horda,Klasyczne fantasy,Miasta,Rytuały Loa,2,Troll,rule_engine
+789,Horda,Klasyczne fantasy,Miasta,Szacunek do przodków,1,Tauren,rule_engine
+790,Horda,Klasyczne fantasy,Miasta,Szacunek do przodków,2,Tauren,rule_engine
+791,Horda,Klasyczne fantasy,Miasta,Równowaga,1,Pandaren,rule_engine
+792,Horda,Klasyczne fantasy,Miasta,Równowaga,2,Pandaren,rule_engine
+793,Horda,Klasyczne fantasy,Miasta,Mrok nieumarłych,1,Nieumarły,rule_engine
+794,Horda,Klasyczne fantasy,Miasta,Mrok nieumarłych,2,Nieumarły,rule_engine
+795,Horda,Klasyczne fantasy,Miasta,Elfia magia,1,Krwawy Elf,rule_engine
+796,Horda,Klasyczne fantasy,Miasta,Elfia magia,2,Krwawy Elf,rule_engine
+797,Horda,Klasyczne fantasy,Miasta,Sprytne wynalazki,1,Goblin,rule_engine
+798,Horda,Klasyczne fantasy,Miasta,Sprytne wynalazki,2,Goblin,rule_engine
+799,Horda,Klasyczne fantasy,Miasta,Smocze moce,1,Dracthyr,rule_engine
+800,Horda,Klasyczne fantasy,Miasta,Smocze moce,2,Dracthyr,rule_engine
+817,Horda,Klasyczne fantasy,Góry/lasy,Honorowe klany,1,Ork,rule_engine
+818,Horda,Klasyczne fantasy,Góry/lasy,Honorowe klany,2,Ork,rule_engine
+819,Horda,Klasyczne fantasy,Góry/lasy,Rytuały Loa,1,Troll,rule_engine
+820,Horda,Klasyczne fantasy,Góry/lasy,Rytuały Loa,2,Troll,rule_engine
+821,Horda,Klasyczne fantasy,Góry/lasy,Szacunek do przodków,1,Tauren,rule_engine
+822,Horda,Klasyczne fantasy,Góry/lasy,Szacunek do przodków,2,Tauren,rule_engine
+823,Horda,Klasyczne fantasy,Góry/lasy,Równowaga,1,Pandaren,rule_engine
+824,Horda,Klasyczne fantasy,Góry/lasy,Równowaga,2,Pandaren,rule_engine
+825,Horda,Klasyczne fantasy,Góry/lasy,Mrok nieumarłych,1,Nieumarły,rule_engine
+826,Horda,Klasyczne fantasy,Góry/lasy,Mrok nieumarłych,2,Nieumarły,rule_engine
+827,Horda,Klasyczne fantasy,Góry/lasy,Elfia magia,1,Krwawy Elf,rule_engine
+828,Horda,Klasyczne fantasy,Góry/lasy,Elfia magia,2,Krwawy Elf,rule_engine
+829,Horda,Klasyczne fantasy,Góry/lasy,Sprytne wynalazki,1,Goblin,rule_engine
+830,Horda,Klasyczne fantasy,Góry/lasy,Sprytne wynalazki,2,Goblin,rule_engine
+831,Horda,Klasyczne fantasy,Góry/lasy,Smocze moce,1,Dracthyr,rule_engine
+832,Horda,Klasyczne fantasy,Góry/lasy,Smocze moce,2,Dracthyr,rule_engine
+849,Horda,Klasyczne fantasy,Wojownicze plemiona,Honorowe klany,1,Ork,rule_engine
+850,Horda,Klasyczne fantasy,Wojownicze plemiona,Honorowe klany,2,Ork,rule_engine
+851,Horda,Klasyczne fantasy,Wojownicze plemiona,Rytuały Loa,1,Troll,rule_engine
+852,Horda,Klasyczne fantasy,Wojownicze plemiona,Rytuały Loa,2,Troll,rule_engine
+853,Horda,Klasyczne fantasy,Wojownicze plemiona,Szacunek do przodków,1,Tauren,rule_engine
+854,Horda,Klasyczne fantasy,Wojownicze plemiona,Szacunek do przodków,2,Tauren,rule_engine
+855,Horda,Klasyczne fantasy,Wojownicze plemiona,Równowaga,1,Pandaren,rule_engine
+856,Horda,Klasyczne fantasy,Wojownicze plemiona,Równowaga,2,Pandaren,rule_engine
+857,Horda,Klasyczne fantasy,Wojownicze plemiona,Mrok nieumarłych,1,Nieumarły,rule_engine
+858,Horda,Klasyczne fantasy,Wojownicze plemiona,Mrok nieumarłych,2,Nieumarły,rule_engine
+859,Horda,Klasyczne fantasy,Wojownicze plemiona,Elfia magia,1,Krwawy Elf,rule_engine
+860,Horda,Klasyczne fantasy,Wojownicze plemiona,Elfia magia,2,Krwawy Elf,rule_engine
+861,Horda,Klasyczne fantasy,Wojownicze plemiona,Sprytne wynalazki,1,Goblin,rule_engine
+862,Horda,Klasyczne fantasy,Wojownicze plemiona,Sprytne wynalazki,2,Goblin,rule_engine
+863,Horda,Klasyczne fantasy,Wojownicze plemiona,Smocze moce,1,Dracthyr,rule_engine
+864,Horda,Klasyczne fantasy,Wojownicze plemiona,Smocze moce,2,Dracthyr,rule_engine
+881,Horda,Klasyczne fantasy,Duchowość,Honorowe klany,1,Ork,rule_engine
+882,Horda,Klasyczne fantasy,Duchowość,Honorowe klany,2,Ork,rule_engine
+883,Horda,Klasyczne fantasy,Duchowość,Rytuały Loa,1,Troll,rule_engine
+884,Horda,Klasyczne fantasy,Duchowość,Rytuały Loa,2,Troll,rule_engine
+885,Horda,Klasyczne fantasy,Duchowość,Szacunek do przodków,1,Tauren,rule_engine
+886,Horda,Klasyczne fantasy,Duchowość,Szacunek do przodków,2,Tauren,rule_engine
+887,Horda,Klasyczne fantasy,Duchowość,Równowaga,1,Pandaren,rule_engine
+888,Horda,Klasyczne fantasy,Duchowość,Równowaga,2,Pandaren,rule_engine
+889,Horda,Klasyczne fantasy,Duchowość,Mrok nieumarłych,1,Nieumarły,rule_engine
+890,Horda,Klasyczne fantasy,Duchowość,Mrok nieumarłych,2,Nieumarły,rule_engine
+891,Horda,Klasyczne fantasy,Duchowość,Elfia magia,1,Krwawy Elf,rule_engine
+892,Horda,Klasyczne fantasy,Duchowość,Elfia magia,2,Krwawy Elf,rule_engine
+893,Horda,Klasyczne fantasy,Duchowość,Sprytne wynalazki,1,Goblin,rule_engine
+894,Horda,Klasyczne fantasy,Duchowość,Sprytne wynalazki,2,Goblin,rule_engine
+895,Horda,Klasyczne fantasy,Duchowość,Smocze moce,1,Dracthyr,rule_engine
+896,Horda,Klasyczne fantasy,Duchowość,Smocze moce,2,Dracthyr,rule_engine
+913,Horda,Klasyczne fantasy,Mrok/magia,Honorowe klany,1,Ork,rule_engine
+914,Horda,Klasyczne fantasy,Mrok/magia,Honorowe klany,2,Ork,rule_engine
+915,Horda,Klasyczne fantasy,Mrok/magia,Rytuały Loa,1,Troll,rule_engine
+916,Horda,Klasyczne fantasy,Mrok/magia,Rytuały Loa,2,Troll,rule_engine
+917,Horda,Klasyczne fantasy,Mrok/magia,Szacunek do przodków,1,Tauren,rule_engine
+918,Horda,Klasyczne fantasy,Mrok/magia,Szacunek do przodków,2,Tauren,rule_engine
+919,Horda,Klasyczne fantasy,Mrok/magia,Równowaga,1,Pandaren,rule_engine
+920,Horda,Klasyczne fantasy,Mrok/magia,Równowaga,2,Pandaren,rule_engine
+921,Horda,Klasyczne fantasy,Mrok/magia,Mrok nieumarłych,1,Nieumarły,rule_engine
+922,Horda,Klasyczne fantasy,Mrok/magia,Mrok nieumarłych,2,Nieumarły,rule_engine
+923,Horda,Klasyczne fantasy,Mrok/magia,Elfia magia,1,Krwawy Elf,rule_engine
+924,Horda,Klasyczne fantasy,Mrok/magia,Elfia magia,2,Krwawy Elf,rule_engine
+925,Horda,Klasyczne fantasy,Mrok/magia,Sprytne wynalazki,1,Goblin,rule_engine
+926,Horda,Klasyczne fantasy,Mrok/magia,Sprytne wynalazki,2,Goblin,rule_engine
+927,Horda,Klasyczne fantasy,Mrok/magia,Smocze moce,1,Dracthyr,rule_engine
+928,Horda,Klasyczne fantasy,Mrok/magia,Smocze moce,2,Dracthyr,rule_engine
+945,Horda,Klasyczne fantasy,Technika/smoki,Honorowe klany,1,Ork,rule_engine
+946,Horda,Klasyczne fantasy,Technika/smoki,Honorowe klany,2,Ork,rule_engine
+947,Horda,Klasyczne fantasy,Technika/smoki,Rytuały Loa,1,Troll,rule_engine
+948,Horda,Klasyczne fantasy,Technika/smoki,Rytuały Loa,2,Troll,rule_engine
+949,Horda,Klasyczne fantasy,Technika/smoki,Szacunek do przodków,1,Tauren,rule_engine
+950,Horda,Klasyczne fantasy,Technika/smoki,Szacunek do przodków,2,Tauren,rule_engine
+951,Horda,Klasyczne fantasy,Technika/smoki,Równowaga,1,Pandaren,rule_engine
+952,Horda,Klasyczne fantasy,Technika/smoki,Równowaga,2,Pandaren,rule_engine
+953,Horda,Klasyczne fantasy,Technika/smoki,Mrok nieumarłych,1,Nieumarły,rule_engine
+954,Horda,Klasyczne fantasy,Technika/smoki,Mrok nieumarłych,2,Nieumarły,rule_engine
+955,Horda,Klasyczne fantasy,Technika/smoki,Elfia magia,1,Krwawy Elf,rule_engine
+956,Horda,Klasyczne fantasy,Technika/smoki,Elfia magia,2,Krwawy Elf,rule_engine
+957,Horda,Klasyczne fantasy,Technika/smoki,Sprytne wynalazki,1,Goblin,rule_engine
+958,Horda,Klasyczne fantasy,Technika/smoki,Sprytne wynalazki,2,Goblin,rule_engine
+959,Horda,Klasyczne fantasy,Technika/smoki,Smocze moce,1,Dracthyr,rule_engine
+960,Horda,Klasyczne fantasy,Technika/smoki,Smocze moce,2,Dracthyr,rule_engine
+977,Horda,Nietypowe pochodzenie,Miasta,Honorowe klany,1,Ork,rule_engine
+978,Horda,Nietypowe pochodzenie,Miasta,Honorowe klany,2,Ork,rule_engine
+979,Horda,Nietypowe pochodzenie,Miasta,Rytuały Loa,1,Troll,rule_engine
+980,Horda,Nietypowe pochodzenie,Miasta,Rytuały Loa,2,Troll,rule_engine
+981,Horda,Nietypowe pochodzenie,Miasta,Szacunek do przodków,1,Tauren,rule_engine
+982,Horda,Nietypowe pochodzenie,Miasta,Szacunek do przodków,2,Tauren,rule_engine
+983,Horda,Nietypowe pochodzenie,Miasta,Równowaga,1,Pandaren,rule_engine
+984,Horda,Nietypowe pochodzenie,Miasta,Równowaga,2,Pandaren,rule_engine
+985,Horda,Nietypowe pochodzenie,Miasta,Mrok nieumarłych,1,Nieumarły,rule_engine
+986,Horda,Nietypowe pochodzenie,Miasta,Mrok nieumarłych,2,Nieumarły,rule_engine
+987,Horda,Nietypowe pochodzenie,Miasta,Elfia magia,1,Krwawy Elf,rule_engine
+988,Horda,Nietypowe pochodzenie,Miasta,Elfia magia,2,Krwawy Elf,rule_engine
+989,Horda,Nietypowe pochodzenie,Miasta,Sprytne wynalazki,1,Goblin,rule_engine
+990,Horda,Nietypowe pochodzenie,Miasta,Sprytne wynalazki,2,Goblin,rule_engine
+991,Horda,Nietypowe pochodzenie,Miasta,Smocze moce,1,Dracthyr,rule_engine
+992,Horda,Nietypowe pochodzenie,Miasta,Smocze moce,2,Dracthyr,rule_engine
+1009,Horda,Nietypowe pochodzenie,Góry/lasy,Honorowe klany,1,Ork,rule_engine
+1010,Horda,Nietypowe pochodzenie,Góry/lasy,Honorowe klany,2,Ork,rule_engine
+1011,Horda,Nietypowe pochodzenie,Góry/lasy,Rytuały Loa,1,Troll,rule_engine
+1012,Horda,Nietypowe pochodzenie,Góry/lasy,Rytuały Loa,2,Troll,rule_engine
+1013,Horda,Nietypowe pochodzenie,Góry/lasy,Szacunek do przodków,1,Tauren,rule_engine
+1014,Horda,Nietypowe pochodzenie,Góry/lasy,Szacunek do przodków,2,Tauren,rule_engine
+1015,Horda,Nietypowe pochodzenie,Góry/lasy,Równowaga,1,Pandaren,rule_engine
+1016,Horda,Nietypowe pochodzenie,Góry/lasy,Równowaga,2,Pandaren,rule_engine
+1017,Horda,Nietypowe pochodzenie,Góry/lasy,Mrok nieumarłych,1,Nieumarły,rule_engine
+1018,Horda,Nietypowe pochodzenie,Góry/lasy,Mrok nieumarłych,2,Nieumarły,rule_engine
+1019,Horda,Nietypowe pochodzenie,Góry/lasy,Elfia magia,1,Krwawy Elf,rule_engine
+1020,Horda,Nietypowe pochodzenie,Góry/lasy,Elfia magia,2,Krwawy Elf,rule_engine
+1021,Horda,Nietypowe pochodzenie,Góry/lasy,Sprytne wynalazki,1,Goblin,rule_engine
+1022,Horda,Nietypowe pochodzenie,Góry/lasy,Sprytne wynalazki,2,Goblin,rule_engine
+1023,Horda,Nietypowe pochodzenie,Góry/lasy,Smocze moce,1,Dracthyr,rule_engine
+1024,Horda,Nietypowe pochodzenie,Góry/lasy,Smocze moce,2,Dracthyr,rule_engine
+1041,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Honorowe klany,1,Ork,rule_engine
+1042,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Honorowe klany,2,Ork,rule_engine
+1043,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Rytuały Loa,1,Troll,rule_engine
+1044,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Rytuały Loa,2,Troll,rule_engine
+1045,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Szacunek do przodków,1,Tauren,rule_engine
+1046,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Szacunek do przodków,2,Tauren,rule_engine
+1047,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Równowaga,1,Pandaren,rule_engine
+1048,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Równowaga,2,Pandaren,rule_engine
+1049,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Mrok nieumarłych,1,Nieumarły,rule_engine
+1050,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Mrok nieumarłych,2,Nieumarły,rule_engine
+1051,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Elfia magia,1,Krwawy Elf,rule_engine
+1052,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Elfia magia,2,Krwawy Elf,rule_engine
+1053,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Sprytne wynalazki,1,Goblin,rule_engine
+1054,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Sprytne wynalazki,2,Goblin,rule_engine
+1055,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Smocze moce,1,Dracthyr,rule_engine
+1056,Horda,Nietypowe pochodzenie,Wojownicze plemiona,Smocze moce,2,Dracthyr,rule_engine
+1073,Horda,Nietypowe pochodzenie,Duchowość,Honorowe klany,1,Ork,rule_engine
+1074,Horda,Nietypowe pochodzenie,Duchowość,Honorowe klany,2,Ork,rule_engine
+1075,Horda,Nietypowe pochodzenie,Duchowość,Rytuały Loa,1,Troll,rule_engine
+1076,Horda,Nietypowe pochodzenie,Duchowość,Rytuały Loa,2,Troll,rule_engine
+1077,Horda,Nietypowe pochodzenie,Duchowość,Szacunek do przodków,1,Tauren,rule_engine
+1078,Horda,Nietypowe pochodzenie,Duchowość,Szacunek do przodków,2,Tauren,rule_engine
+1079,Horda,Nietypowe pochodzenie,Duchowość,Równowaga,1,Pandaren,rule_engine
+1080,Horda,Nietypowe pochodzenie,Duchowość,Równowaga,2,Pandaren,rule_engine
+1081,Horda,Nietypowe pochodzenie,Duchowość,Mrok nieumarłych,1,Nieumarły,rule_engine
+1082,Horda,Nietypowe pochodzenie,Duchowość,Mrok nieumarłych,2,Nieumarły,rule_engine
+1083,Horda,Nietypowe pochodzenie,Duchowość,Elfia magia,1,Krwawy Elf,rule_engine
+1084,Horda,Nietypowe pochodzenie,Duchowość,Elfia magia,2,Krwawy Elf,rule_engine
+1085,Horda,Nietypowe pochodzenie,Duchowość,Sprytne wynalazki,1,Goblin,rule_engine
+1086,Horda,Nietypowe pochodzenie,Duchowość,Sprytne wynalazki,2,Goblin,rule_engine
+1087,Horda,Nietypowe pochodzenie,Duchowość,Smocze moce,1,Dracthyr,rule_engine
+1088,Horda,Nietypowe pochodzenie,Duchowość,Smocze moce,2,Dracthyr,rule_engine
+1105,Horda,Nietypowe pochodzenie,Mrok/magia,Honorowe klany,1,Ork,rule_engine
+1106,Horda,Nietypowe pochodzenie,Mrok/magia,Honorowe klany,2,Ork,rule_engine
+1107,Horda,Nietypowe pochodzenie,Mrok/magia,Rytuały Loa,1,Troll,rule_engine
+1108,Horda,Nietypowe pochodzenie,Mrok/magia,Rytuały Loa,2,Troll,rule_engine
+1109,Horda,Nietypowe pochodzenie,Mrok/magia,Szacunek do przodków,1,Tauren,rule_engine
+1110,Horda,Nietypowe pochodzenie,Mrok/magia,Szacunek do przodków,2,Tauren,rule_engine
+1111,Horda,Nietypowe pochodzenie,Mrok/magia,Równowaga,1,Pandaren,rule_engine
+1112,Horda,Nietypowe pochodzenie,Mrok/magia,Równowaga,2,Pandaren,rule_engine
+1113,Horda,Nietypowe pochodzenie,Mrok/magia,Mrok nieumarłych,1,Nieumarły,rule_engine
+1114,Horda,Nietypowe pochodzenie,Mrok/magia,Mrok nieumarłych,2,Nieumarły,rule_engine
+1115,Horda,Nietypowe pochodzenie,Mrok/magia,Elfia magia,1,Krwawy Elf,rule_engine
+1116,Horda,Nietypowe pochodzenie,Mrok/magia,Elfia magia,2,Krwawy Elf,rule_engine
+1117,Horda,Nietypowe pochodzenie,Mrok/magia,Sprytne wynalazki,1,Goblin,rule_engine
+1118,Horda,Nietypowe pochodzenie,Mrok/magia,Sprytne wynalazki,2,Goblin,rule_engine
+1119,Horda,Nietypowe pochodzenie,Mrok/magia,Smocze moce,1,Dracthyr,rule_engine
+1120,Horda,Nietypowe pochodzenie,Mrok/magia,Smocze moce,2,Dracthyr,rule_engine
+1137,Horda,Nietypowe pochodzenie,Technika/smoki,Honorowe klany,1,Ork,rule_engine
+1138,Horda,Nietypowe pochodzenie,Technika/smoki,Honorowe klany,2,Ork,rule_engine
+1139,Horda,Nietypowe pochodzenie,Technika/smoki,Rytuały Loa,1,Troll,rule_engine
+1140,Horda,Nietypowe pochodzenie,Technika/smoki,Rytuały Loa,2,Troll,rule_engine
+1141,Horda,Nietypowe pochodzenie,Technika/smoki,Szacunek do przodków,1,Tauren,rule_engine
+1142,Horda,Nietypowe pochodzenie,Technika/smoki,Szacunek do przodków,2,Tauren,rule_engine
+1143,Horda,Nietypowe pochodzenie,Technika/smoki,Równowaga,1,Pandaren,rule_engine
+1144,Horda,Nietypowe pochodzenie,Technika/smoki,Równowaga,2,Pandaren,rule_engine
+1145,Horda,Nietypowe pochodzenie,Technika/smoki,Mrok nieumarłych,1,Nieumarły,rule_engine
+1146,Horda,Nietypowe pochodzenie,Technika/smoki,Mrok nieumarłych,2,Nieumarły,rule_engine
+1147,Horda,Nietypowe pochodzenie,Technika/smoki,Elfia magia,1,Krwawy Elf,rule_engine
+1148,Horda,Nietypowe pochodzenie,Technika/smoki,Elfia magia,2,Krwawy Elf,rule_engine
+1149,Horda,Nietypowe pochodzenie,Technika/smoki,Sprytne wynalazki,1,Goblin,rule_engine
+1150,Horda,Nietypowe pochodzenie,Technika/smoki,Sprytne wynalazki,2,Goblin,rule_engine
+1151,Horda,Nietypowe pochodzenie,Technika/smoki,Smocze moce,1,Dracthyr,rule_engine
+1152,Horda,Nietypowe pochodzenie,Technika/smoki,Smocze moce,2,Dracthyr,rule_engine
+1169,Horda,Tradycja i natura,Miasta,Honorowe klany,1,Ork,rule_engine
+1170,Horda,Tradycja i natura,Miasta,Honorowe klany,2,Ork,rule_engine
+1171,Horda,Tradycja i natura,Miasta,Rytuały Loa,1,Troll,rule_engine
+1172,Horda,Tradycja i natura,Miasta,Rytuały Loa,2,Troll,rule_engine
+1173,Horda,Tradycja i natura,Miasta,Szacunek do przodków,1,Tauren,rule_engine
+1174,Horda,Tradycja i natura,Miasta,Szacunek do przodków,2,Tauren,rule_engine
+1175,Horda,Tradycja i natura,Miasta,Równowaga,1,Pandaren,rule_engine
+1176,Horda,Tradycja i natura,Miasta,Równowaga,2,Pandaren,rule_engine
+1177,Horda,Tradycja i natura,Miasta,Mrok nieumarłych,1,Nieumarły,rule_engine
+1178,Horda,Tradycja i natura,Miasta,Mrok nieumarłych,2,Nieumarły,rule_engine
+1179,Horda,Tradycja i natura,Miasta,Elfia magia,1,Krwawy Elf,rule_engine
+1180,Horda,Tradycja i natura,Miasta,Elfia magia,2,Krwawy Elf,rule_engine
+1181,Horda,Tradycja i natura,Miasta,Sprytne wynalazki,1,Goblin,rule_engine
+1182,Horda,Tradycja i natura,Miasta,Sprytne wynalazki,2,Goblin,rule_engine
+1183,Horda,Tradycja i natura,Miasta,Smocze moce,1,Dracthyr,rule_engine
+1184,Horda,Tradycja i natura,Miasta,Smocze moce,2,Dracthyr,rule_engine
+1201,Horda,Tradycja i natura,Góry/lasy,Honorowe klany,1,Ork,rule_engine
+1202,Horda,Tradycja i natura,Góry/lasy,Honorowe klany,2,Ork,rule_engine
+1203,Horda,Tradycja i natura,Góry/lasy,Rytuały Loa,1,Troll,rule_engine
+1204,Horda,Tradycja i natura,Góry/lasy,Rytuały Loa,2,Troll,rule_engine
+1205,Horda,Tradycja i natura,Góry/lasy,Szacunek do przodków,1,Tauren,rule_engine
+1206,Horda,Tradycja i natura,Góry/lasy,Szacunek do przodków,2,Tauren,rule_engine
+1207,Horda,Tradycja i natura,Góry/lasy,Równowaga,1,Pandaren,rule_engine
+1208,Horda,Tradycja i natura,Góry/lasy,Równowaga,2,Pandaren,rule_engine
+1209,Horda,Tradycja i natura,Góry/lasy,Mrok nieumarłych,1,Nieumarły,rule_engine
+1210,Horda,Tradycja i natura,Góry/lasy,Mrok nieumarłych,2,Nieumarły,rule_engine
+1211,Horda,Tradycja i natura,Góry/lasy,Elfia magia,1,Krwawy Elf,rule_engine
+1212,Horda,Tradycja i natura,Góry/lasy,Elfia magia,2,Krwawy Elf,rule_engine
+1213,Horda,Tradycja i natura,Góry/lasy,Sprytne wynalazki,1,Goblin,rule_engine
+1214,Horda,Tradycja i natura,Góry/lasy,Sprytne wynalazki,2,Goblin,rule_engine
+1215,Horda,Tradycja i natura,Góry/lasy,Smocze moce,1,Dracthyr,rule_engine
+1216,Horda,Tradycja i natura,Góry/lasy,Smocze moce,2,Dracthyr,rule_engine
+1233,Horda,Tradycja i natura,Wojownicze plemiona,Honorowe klany,1,Ork,rule_engine
+1234,Horda,Tradycja i natura,Wojownicze plemiona,Honorowe klany,2,Ork,rule_engine
+1235,Horda,Tradycja i natura,Wojownicze plemiona,Rytuały Loa,1,Troll,rule_engine
+1236,Horda,Tradycja i natura,Wojownicze plemiona,Rytuały Loa,2,Troll,rule_engine
+1237,Horda,Tradycja i natura,Wojownicze plemiona,Szacunek do przodków,1,Tauren,rule_engine
+1238,Horda,Tradycja i natura,Wojownicze plemiona,Szacunek do przodków,2,Tauren,rule_engine
+1239,Horda,Tradycja i natura,Wojownicze plemiona,Równowaga,1,Pandaren,rule_engine
+1240,Horda,Tradycja i natura,Wojownicze plemiona,Równowaga,2,Pandaren,rule_engine
+1241,Horda,Tradycja i natura,Wojownicze plemiona,Mrok nieumarłych,1,Nieumarły,rule_engine
+1242,Horda,Tradycja i natura,Wojownicze plemiona,Mrok nieumarłych,2,Nieumarły,rule_engine
+1243,Horda,Tradycja i natura,Wojownicze plemiona,Elfia magia,1,Krwawy Elf,rule_engine
+1244,Horda,Tradycja i natura,Wojownicze plemiona,Elfia magia,2,Krwawy Elf,rule_engine
+1245,Horda,Tradycja i natura,Wojownicze plemiona,Sprytne wynalazki,1,Goblin,rule_engine
+1246,Horda,Tradycja i natura,Wojownicze plemiona,Sprytne wynalazki,2,Goblin,rule_engine
+1247,Horda,Tradycja i natura,Wojownicze plemiona,Smocze moce,1,Dracthyr,rule_engine
+1248,Horda,Tradycja i natura,Wojownicze plemiona,Smocze moce,2,Dracthyr,rule_engine
+1265,Horda,Tradycja i natura,Duchowość,Honorowe klany,1,Ork,rule_engine
+1266,Horda,Tradycja i natura,Duchowość,Honorowe klany,2,Ork,rule_engine
+1267,Horda,Tradycja i natura,Duchowość,Rytuały Loa,1,Troll,rule_engine
+1268,Horda,Tradycja i natura,Duchowość,Rytuały Loa,2,Troll,rule_engine
+1269,Horda,Tradycja i natura,Duchowość,Szacunek do przodków,1,Tauren,rule_engine
+1270,Horda,Tradycja i natura,Duchowość,Szacunek do przodków,2,Tauren,rule_engine
+1271,Horda,Tradycja i natura,Duchowość,Równowaga,1,Pandaren,rule_engine
+1272,Horda,Tradycja i natura,Duchowość,Równowaga,2,Pandaren,rule_engine
+1273,Horda,Tradycja i natura,Duchowość,Mrok nieumarłych,1,Nieumarły,rule_engine
+1274,Horda,Tradycja i natura,Duchowość,Mrok nieumarłych,2,Nieumarły,rule_engine
+1275,Horda,Tradycja i natura,Duchowość,Elfia magia,1,Krwawy Elf,rule_engine
+1276,Horda,Tradycja i natura,Duchowość,Elfia magia,2,Krwawy Elf,rule_engine
+1277,Horda,Tradycja i natura,Duchowość,Sprytne wynalazki,1,Goblin,rule_engine
+1278,Horda,Tradycja i natura,Duchowość,Sprytne wynalazki,2,Goblin,rule_engine
+1279,Horda,Tradycja i natura,Duchowość,Smocze moce,1,Dracthyr,rule_engine
+1280,Horda,Tradycja i natura,Duchowość,Smocze moce,2,Dracthyr,rule_engine
+1297,Horda,Tradycja i natura,Mrok/magia,Honorowe klany,1,Ork,rule_engine
+1298,Horda,Tradycja i natura,Mrok/magia,Honorowe klany,2,Ork,rule_engine
+1299,Horda,Tradycja i natura,Mrok/magia,Rytuały Loa,1,Troll,rule_engine
+1300,Horda,Tradycja i natura,Mrok/magia,Rytuały Loa,2,Troll,rule_engine
+1301,Horda,Tradycja i natura,Mrok/magia,Szacunek do przodków,1,Tauren,rule_engine
+1302,Horda,Tradycja i natura,Mrok/magia,Szacunek do przodków,2,Tauren,rule_engine
+1303,Horda,Tradycja i natura,Mrok/magia,Równowaga,1,Pandaren,rule_engine
+1304,Horda,Tradycja i natura,Mrok/magia,Równowaga,2,Pandaren,rule_engine
+1305,Horda,Tradycja i natura,Mrok/magia,Mrok nieumarłych,1,Nieumarły,rule_engine
+1306,Horda,Tradycja i natura,Mrok/magia,Mrok nieumarłych,2,Nieumarły,rule_engine
+1307,Horda,Tradycja i natura,Mrok/magia,Elfia magia,1,Krwawy Elf,rule_engine
+1308,Horda,Tradycja i natura,Mrok/magia,Elfia magia,2,Krwawy Elf,rule_engine
+1309,Horda,Tradycja i natura,Mrok/magia,Sprytne wynalazki,1,Goblin,rule_engine
+1310,Horda,Tradycja i natura,Mrok/magia,Sprytne wynalazki,2,Goblin,rule_engine
+1311,Horda,Tradycja i natura,Mrok/magia,Smocze moce,1,Dracthyr,rule_engine
+1312,Horda,Tradycja i natura,Mrok/magia,Smocze moce,2,Dracthyr,rule_engine
+1329,Horda,Tradycja i natura,Technika/smoki,Honorowe klany,1,Ork,rule_engine
+1330,Horda,Tradycja i natura,Technika/smoki,Honorowe klany,2,Ork,rule_engine
+1331,Horda,Tradycja i natura,Technika/smoki,Rytuały Loa,1,Troll,rule_engine
+1332,Horda,Tradycja i natura,Technika/smoki,Rytuały Loa,2,Troll,rule_engine
+1333,Horda,Tradycja i natura,Technika/smoki,Szacunek do przodków,1,Tauren,rule_engine
+1334,Horda,Tradycja i natura,Technika/smoki,Szacunek do przodków,2,Tauren,rule_engine
+1335,Horda,Tradycja i natura,Technika/smoki,Równowaga,1,Pandaren,rule_engine
+1336,Horda,Tradycja i natura,Technika/smoki,Równowaga,2,Pandaren,rule_engine
+1337,Horda,Tradycja i natura,Technika/smoki,Mrok nieumarłych,1,Nieumarły,rule_engine
+1338,Horda,Tradycja i natura,Technika/smoki,Mrok nieumarłych,2,Nieumarły,rule_engine
+1339,Horda,Tradycja i natura,Technika/smoki,Elfia magia,1,Krwawy Elf,rule_engine
+1340,Horda,Tradycja i natura,Technika/smoki,Elfia magia,2,Krwawy Elf,rule_engine
+1341,Horda,Tradycja i natura,Technika/smoki,Sprytne wynalazki,1,Goblin,rule_engine
+1342,Horda,Tradycja i natura,Technika/smoki,Sprytne wynalazki,2,Goblin,rule_engine
+1343,Horda,Tradycja i natura,Technika/smoki,Smocze moce,1,Dracthyr,rule_engine
+1344,Horda,Tradycja i natura,Technika/smoki,Smocze moce,2,Dracthyr,rule_engine
+1361,Horda,"Mrok, magia, technika",Miasta,Honorowe klany,1,Ork,rule_engine
+1362,Horda,"Mrok, magia, technika",Miasta,Honorowe klany,2,Ork,rule_engine
+1363,Horda,"Mrok, magia, technika",Miasta,Rytuały Loa,1,Troll,rule_engine
+1364,Horda,"Mrok, magia, technika",Miasta,Rytuały Loa,2,Troll,rule_engine
+1365,Horda,"Mrok, magia, technika",Miasta,Szacunek do przodków,1,Tauren,rule_engine
+1366,Horda,"Mrok, magia, technika",Miasta,Szacunek do przodków,2,Tauren,rule_engine
+1367,Horda,"Mrok, magia, technika",Miasta,Równowaga,1,Pandaren,rule_engine
+1368,Horda,"Mrok, magia, technika",Miasta,Równowaga,2,Pandaren,rule_engine
+1369,Horda,"Mrok, magia, technika",Miasta,Mrok nieumarłych,1,Nieumarły,rule_engine
+1370,Horda,"Mrok, magia, technika",Miasta,Mrok nieumarłych,2,Nieumarły,rule_engine
+1371,Horda,"Mrok, magia, technika",Miasta,Elfia magia,1,Krwawy Elf,rule_engine
+1372,Horda,"Mrok, magia, technika",Miasta,Elfia magia,2,Krwawy Elf,rule_engine
+1373,Horda,"Mrok, magia, technika",Miasta,Sprytne wynalazki,1,Goblin,rule_engine
+1374,Horda,"Mrok, magia, technika",Miasta,Sprytne wynalazki,2,Goblin,rule_engine
+1375,Horda,"Mrok, magia, technika",Miasta,Smocze moce,1,Dracthyr,rule_engine
+1376,Horda,"Mrok, magia, technika",Miasta,Smocze moce,2,Dracthyr,rule_engine
+1393,Horda,"Mrok, magia, technika",Góry/lasy,Honorowe klany,1,Ork,rule_engine
+1394,Horda,"Mrok, magia, technika",Góry/lasy,Honorowe klany,2,Ork,rule_engine
+1395,Horda,"Mrok, magia, technika",Góry/lasy,Rytuały Loa,1,Troll,rule_engine
+1396,Horda,"Mrok, magia, technika",Góry/lasy,Rytuały Loa,2,Troll,rule_engine
+1397,Horda,"Mrok, magia, technika",Góry/lasy,Szacunek do przodków,1,Tauren,rule_engine
+1398,Horda,"Mrok, magia, technika",Góry/lasy,Szacunek do przodków,2,Tauren,rule_engine
+1399,Horda,"Mrok, magia, technika",Góry/lasy,Równowaga,1,Pandaren,rule_engine
+1400,Horda,"Mrok, magia, technika",Góry/lasy,Równowaga,2,Pandaren,rule_engine
+1401,Horda,"Mrok, magia, technika",Góry/lasy,Mrok nieumarłych,1,Nieumarły,rule_engine
+1402,Horda,"Mrok, magia, technika",Góry/lasy,Mrok nieumarłych,2,Nieumarły,rule_engine
+1403,Horda,"Mrok, magia, technika",Góry/lasy,Elfia magia,1,Krwawy Elf,rule_engine
+1404,Horda,"Mrok, magia, technika",Góry/lasy,Elfia magia,2,Krwawy Elf,rule_engine
+1405,Horda,"Mrok, magia, technika",Góry/lasy,Sprytne wynalazki,1,Goblin,rule_engine
+1406,Horda,"Mrok, magia, technika",Góry/lasy,Sprytne wynalazki,2,Goblin,rule_engine
+1407,Horda,"Mrok, magia, technika",Góry/lasy,Smocze moce,1,Dracthyr,rule_engine
+1408,Horda,"Mrok, magia, technika",Góry/lasy,Smocze moce,2,Dracthyr,rule_engine
+1425,Horda,"Mrok, magia, technika",Wojownicze plemiona,Honorowe klany,1,Ork,rule_engine
+1426,Horda,"Mrok, magia, technika",Wojownicze plemiona,Honorowe klany,2,Ork,rule_engine
+1427,Horda,"Mrok, magia, technika",Wojownicze plemiona,Rytuały Loa,1,Troll,rule_engine
+1428,Horda,"Mrok, magia, technika",Wojownicze plemiona,Rytuały Loa,2,Troll,rule_engine
+1429,Horda,"Mrok, magia, technika",Wojownicze plemiona,Szacunek do przodków,1,Tauren,rule_engine
+1430,Horda,"Mrok, magia, technika",Wojownicze plemiona,Szacunek do przodków,2,Tauren,rule_engine
+1431,Horda,"Mrok, magia, technika",Wojownicze plemiona,Równowaga,1,Pandaren,rule_engine
+1432,Horda,"Mrok, magia, technika",Wojownicze plemiona,Równowaga,2,Pandaren,rule_engine
+1433,Horda,"Mrok, magia, technika",Wojownicze plemiona,Mrok nieumarłych,1,Nieumarły,rule_engine
+1434,Horda,"Mrok, magia, technika",Wojownicze plemiona,Mrok nieumarłych,2,Nieumarły,rule_engine
+1435,Horda,"Mrok, magia, technika",Wojownicze plemiona,Elfia magia,1,Krwawy Elf,rule_engine
+1436,Horda,"Mrok, magia, technika",Wojownicze plemiona,Elfia magia,2,Krwawy Elf,rule_engine
+1437,Horda,"Mrok, magia, technika",Wojownicze plemiona,Sprytne wynalazki,1,Goblin,rule_engine
+1438,Horda,"Mrok, magia, technika",Wojownicze plemiona,Sprytne wynalazki,2,Goblin,rule_engine
+1439,Horda,"Mrok, magia, technika",Wojownicze plemiona,Smocze moce,1,Dracthyr,rule_engine
+1440,Horda,"Mrok, magia, technika",Wojownicze plemiona,Smocze moce,2,Dracthyr,rule_engine
+1457,Horda,"Mrok, magia, technika",Duchowość,Honorowe klany,1,Ork,rule_engine
+1458,Horda,"Mrok, magia, technika",Duchowość,Honorowe klany,2,Ork,rule_engine
+1459,Horda,"Mrok, magia, technika",Duchowość,Rytuały Loa,1,Troll,rule_engine
+1460,Horda,"Mrok, magia, technika",Duchowość,Rytuały Loa,2,Troll,rule_engine
+1461,Horda,"Mrok, magia, technika",Duchowość,Szacunek do przodków,1,Tauren,rule_engine
+1462,Horda,"Mrok, magia, technika",Duchowość,Szacunek do przodków,2,Tauren,rule_engine
+1463,Horda,"Mrok, magia, technika",Duchowość,Równowaga,1,Pandaren,rule_engine
+1464,Horda,"Mrok, magia, technika",Duchowość,Równowaga,2,Pandaren,rule_engine
+1465,Horda,"Mrok, magia, technika",Duchowość,Mrok nieumarłych,1,Nieumarły,rule_engine
+1466,Horda,"Mrok, magia, technika",Duchowość,Mrok nieumarłych,2,Nieumarły,rule_engine
+1467,Horda,"Mrok, magia, technika",Duchowość,Elfia magia,1,Krwawy Elf,rule_engine
+1468,Horda,"Mrok, magia, technika",Duchowość,Elfia magia,2,Krwawy Elf,rule_engine
+1469,Horda,"Mrok, magia, technika",Duchowość,Sprytne wynalazki,1,Goblin,rule_engine
+1470,Horda,"Mrok, magia, technika",Duchowość,Sprytne wynalazki,2,Goblin,rule_engine
+1471,Horda,"Mrok, magia, technika",Duchowość,Smocze moce,1,Dracthyr,rule_engine
+1472,Horda,"Mrok, magia, technika",Duchowość,Smocze moce,2,Dracthyr,rule_engine
+1489,Horda,"Mrok, magia, technika",Mrok/magia,Honorowe klany,1,Ork,rule_engine
+1490,Horda,"Mrok, magia, technika",Mrok/magia,Honorowe klany,2,Ork,rule_engine
+1491,Horda,"Mrok, magia, technika",Mrok/magia,Rytuały Loa,1,Troll,rule_engine
+1492,Horda,"Mrok, magia, technika",Mrok/magia,Rytuały Loa,2,Troll,rule_engine
+1493,Horda,"Mrok, magia, technika",Mrok/magia,Szacunek do przodków,1,Tauren,rule_engine
+1494,Horda,"Mrok, magia, technika",Mrok/magia,Szacunek do przodków,2,Tauren,rule_engine
+1495,Horda,"Mrok, magia, technika",Mrok/magia,Równowaga,1,Pandaren,rule_engine
+1496,Horda,"Mrok, magia, technika",Mrok/magia,Równowaga,2,Pandaren,rule_engine
+1497,Horda,"Mrok, magia, technika",Mrok/magia,Mrok nieumarłych,1,Nieumarły,rule_engine
+1498,Horda,"Mrok, magia, technika",Mrok/magia,Mrok nieumarłych,2,Nieumarły,rule_engine
+1499,Horda,"Mrok, magia, technika",Mrok/magia,Elfia magia,1,Krwawy Elf,rule_engine
+1500,Horda,"Mrok, magia, technika",Mrok/magia,Elfia magia,2,Krwawy Elf,rule_engine
+1501,Horda,"Mrok, magia, technika",Mrok/magia,Sprytne wynalazki,1,Goblin,rule_engine
+1502,Horda,"Mrok, magia, technika",Mrok/magia,Sprytne wynalazki,2,Goblin,rule_engine
+1503,Horda,"Mrok, magia, technika",Mrok/magia,Smocze moce,1,Dracthyr,rule_engine
+1504,Horda,"Mrok, magia, technika",Mrok/magia,Smocze moce,2,Dracthyr,rule_engine
+1521,Horda,"Mrok, magia, technika",Technika/smoki,Honorowe klany,1,Ork,rule_engine
+1522,Horda,"Mrok, magia, technika",Technika/smoki,Honorowe klany,2,Ork,rule_engine
+1523,Horda,"Mrok, magia, technika",Technika/smoki,Rytuały Loa,1,Troll,rule_engine
+1524,Horda,"Mrok, magia, technika",Technika/smoki,Rytuały Loa,2,Troll,rule_engine
+1525,Horda,"Mrok, magia, technika",Technika/smoki,Szacunek do przodków,1,Tauren,rule_engine
+1526,Horda,"Mrok, magia, technika",Technika/smoki,Szacunek do przodków,2,Tauren,rule_engine
+1527,Horda,"Mrok, magia, technika",Technika/smoki,Równowaga,1,Pandaren,rule_engine
+1528,Horda,"Mrok, magia, technika",Technika/smoki,Równowaga,2,Pandaren,rule_engine
+1529,Horda,"Mrok, magia, technika",Technika/smoki,Mrok nieumarłych,1,Nieumarły,rule_engine
+1530,Horda,"Mrok, magia, technika",Technika/smoki,Mrok nieumarłych,2,Nieumarły,rule_engine
+1531,Horda,"Mrok, magia, technika",Technika/smoki,Elfia magia,1,Krwawy Elf,rule_engine
+1532,Horda,"Mrok, magia, technika",Technika/smoki,Elfia magia,2,Krwawy Elf,rule_engine
+1533,Horda,"Mrok, magia, technika",Technika/smoki,Sprytne wynalazki,1,Goblin,rule_engine
+1534,Horda,"Mrok, magia, technika",Technika/smoki,Sprytne wynalazki,2,Goblin,rule_engine
+1535,Horda,"Mrok, magia, technika",Technika/smoki,Smocze moce,1,Dracthyr,rule_engine
+1536,Horda,"Mrok, magia, technika",Technika/smoki,Smocze moce,2,Dracthyr,rule_engine

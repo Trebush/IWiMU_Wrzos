@@ -1,0 +1,115 @@
+{
+  "plik": "dane.csv",
+  "kodowanie": "UTF-8",
+  "separator": ",",
+  "kolumny": {
+    "sample_id": {
+      "rola": "identyfikator",
+      "typ": "integer",
+      "do_modelu": false,
+      "opis": "Pozycja kombinacji w pełnej enumeracji, numeracja od 1."
+    },
+    "frakcja": {
+      "rola": "cecha",
+      "typ": "wybor",
+      "do_modelu": true,
+      "opis": "Którą frakcję wybierasz?",
+      "wartosci": [
+        "Przymierze",
+        "Horda"
+      ]
+    },
+    "klimat": {
+      "rola": "cecha",
+      "typ": "wybor",
+      "do_modelu": true,
+      "opis": "Jaki klimat świata bardziej Ci odpowiada?",
+      "wartosci": [
+        "Klasyczne fantasy",
+        "Nietypowe pochodzenie",
+        "Tradycja i natura",
+        "Mrok, magia, technika"
+      ]
+    },
+    "motyw": {
+      "rola": "cecha",
+      "typ": "wybor",
+      "do_modelu": true,
+      "opis": "Jaki motyw postaci lub społeczności lubisz?",
+      "wartosci": [
+        "Miasta",
+        "Góry/lasy",
+        "Wojownicze plemiona",
+        "Duchowość",
+        "Mrok/magia",
+        "Technika/smoki"
+      ]
+    },
+    "preferencja": {
+      "rola": "cecha",
+      "typ": "wybor",
+      "do_modelu": true,
+      "opis": "Co jest dla Ciebie najciekawsze w rasie?",
+      "wartosci": [
+        "Królestwo i rycerstwo",
+        "Wynalazki",
+        "Górskie klany",
+        "Nocne lasy",
+        "Sztuki walki",
+        "Światłość",
+        "Wilkołak",
+        "Smok",
+        "Honorowe klany",
+        "Rytuały Loa",
+        "Szacunek do przodków",
+        "Równowaga",
+        "Mrok nieumarłych",
+        "Elfia magia",
+        "Sprytne wynalazki",
+        "Smocze moce"
+      ]
+    },
+    "liczba_form_rasowych": {
+      "rola": "cecha",
+      "typ": "liczba",
+      "do_modelu": true,
+      "opis": "Ile form rasowych postaci chcesz mieć?",
+      "zakres": [
+        1,
+        2
+      ],
+      "wartosci_generowane": "Liczby całkowite w zakresie domkniętym."
+    },
+    "rasa": {
+      "rola": "etykieta",
+      "typ": "kategoria",
+      "do_modelu": false,
+      "wartosci": [
+        "Człowiek",
+        "Dracthyr",
+        "Draenei",
+        "Gnom",
+        "Goblin",
+        "Krasnolud",
+        "Krwawy Elf",
+        "Nieumarły",
+        "Nocny Elf",
+        "Ork",
+        "Pandaren",
+        "Tauren",
+        "Troll",
+        "Worgen"
+      ],
+      "opis": "Decyzja ustalona przez silnik wnioskujący w przód."
+    },
+    "label_source": {
+      "rola": "pochodzenie_etykiety",
+      "typ": "tekst",
+      "do_modelu": false,
+      "wartosci": [
+        "rule_engine"
+      ],
+      "opis": "Źródło etykiety celu."
+    }
+  }
+}

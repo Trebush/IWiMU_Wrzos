@@ -1,0 +1,6914 @@
+[
+  {
+    "sample_id": 10,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 12,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 13,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 15,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 17,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 18,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 19,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 20,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 21,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 22,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 23,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 24,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 25,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 26,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 27,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 28,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 29,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 30,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 31,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 32,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 42,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 44,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 45,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 47,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 49,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 50,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 51,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 52,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 53,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 54,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 55,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 56,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 57,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 58,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 59,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 60,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 61,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 62,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 63,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 64,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 74,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 76,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 77,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 79,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 81,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 82,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 83,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 84,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 85,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 86,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 87,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 88,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 89,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 90,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 91,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 92,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 93,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 94,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 95,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 96,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 106,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 108,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 109,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 111,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 113,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 114,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 115,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 116,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 117,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 118,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 119,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 120,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 121,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 122,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 123,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 124,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 125,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 126,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 127,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 128,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 138,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 140,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 141,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 143,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 145,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 146,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 147,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 148,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 149,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 150,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 151,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 152,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 153,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 154,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 155,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 156,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 157,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 158,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 159,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 160,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 170,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 172,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 173,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 175,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 177,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 178,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 179,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 180,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 181,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 182,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 183,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 184,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 185,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 186,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 187,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 188,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 189,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 190,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 191,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 192,
+    "frakcja": "Przymierze",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 202,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 204,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 205,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 207,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 209,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 210,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 211,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 212,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 213,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 214,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 215,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 216,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 217,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 218,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 219,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 220,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 221,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 222,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 223,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 224,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 234,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 236,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 237,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 239,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 241,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 242,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 243,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 244,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 245,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 246,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 247,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 248,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 249,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 250,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 251,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 252,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 253,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 254,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 255,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 256,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 266,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 268,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 269,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 271,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 273,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 274,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 275,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 276,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 277,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 278,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 279,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 280,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 281,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 282,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 283,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 284,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 285,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 286,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 287,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 288,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 298,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 300,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 301,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 303,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 305,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 306,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 307,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 308,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 309,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 310,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 311,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 312,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 313,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 314,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 315,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 316,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 317,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 318,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 319,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 320,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 330,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 332,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 333,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 335,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 337,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 338,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 339,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 340,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 341,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 342,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 343,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 344,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 345,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 346,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 347,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 348,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 349,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 350,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 351,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 352,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 362,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 364,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 365,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 367,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 369,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 370,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 371,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 372,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 373,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 374,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 375,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 376,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 377,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 378,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 379,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 380,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 381,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 382,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 383,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 384,
+    "frakcja": "Przymierze",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 394,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 396,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 397,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 399,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 401,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 402,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 403,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 404,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 405,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 406,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 407,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 408,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 409,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 410,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 411,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 412,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 413,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 414,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 415,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 416,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 426,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 428,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 429,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 431,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 433,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 434,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 435,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 436,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 437,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 438,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 439,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 440,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 441,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 442,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 443,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 444,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 445,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 446,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 447,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 448,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 458,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 460,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 461,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 463,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 465,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 466,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 467,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 468,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 469,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 470,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 471,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 472,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 473,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 474,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 475,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 476,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 477,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 478,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 479,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 480,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 490,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 492,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 493,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 495,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 497,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 498,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 499,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 500,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 501,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 502,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 503,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 504,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 505,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 506,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 507,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 508,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 509,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 510,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 511,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 512,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 522,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 524,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 525,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 527,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 529,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 530,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 531,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 532,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 533,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 534,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 535,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 536,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 537,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 538,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 539,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 540,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 541,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 542,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 543,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 544,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 554,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 556,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 557,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 559,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 561,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 562,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 563,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 564,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 565,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 566,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 567,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 568,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 569,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 570,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 571,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 572,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 573,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 574,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 575,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 576,
+    "frakcja": "Przymierze",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 586,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 588,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 589,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 591,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 593,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 594,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 595,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 596,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 597,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 598,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 599,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 600,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 601,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 602,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 603,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 604,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 605,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 606,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 607,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 608,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 618,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 620,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 621,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 623,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 625,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 626,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 627,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 628,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 629,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 630,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 631,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 632,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 633,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 634,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 635,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 636,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 637,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 638,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 639,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 640,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 650,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 652,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 653,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 655,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 657,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 658,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 659,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 660,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 661,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 662,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 663,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 664,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 665,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 666,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 667,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 668,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 669,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 670,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 671,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 672,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 682,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 684,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 685,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 687,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 689,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 690,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 691,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 692,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 693,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 694,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 695,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 696,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 697,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 698,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 699,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 700,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 701,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 702,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 703,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 704,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 714,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 716,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 717,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 719,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 721,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 722,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 723,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 724,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 725,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 726,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 727,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 728,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 729,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 730,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 731,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 732,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 733,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 734,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 735,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 736,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 746,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 748,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 749,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 751,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 753,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 754,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Honorowe klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 755,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 756,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Rytuały Loa",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 757,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 758,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Szacunek do przodków",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 759,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 760,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Równowaga",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 761,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 762,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Mrok nieumarłych",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 763,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 764,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Elfia magia",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 765,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 766,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sprytne wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 767,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 768,
+    "frakcja": "Przymierze",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smocze moce",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 769,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 770,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 771,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 772,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 773,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 774,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 775,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 776,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 777,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 778,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 779,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 780,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 781,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 782,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 783,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 784,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 801,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 802,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 803,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 804,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 805,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 806,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 807,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 808,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 809,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 810,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 811,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 812,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 813,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 814,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 815,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 816,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 833,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 834,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 835,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 836,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 837,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 838,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 839,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 840,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 841,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 842,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 843,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 844,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 845,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 846,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 847,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 848,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 865,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 866,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 867,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 868,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 869,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 870,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 871,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 872,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 873,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 874,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 875,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 876,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 877,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 878,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 879,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 880,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 897,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 898,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 899,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 900,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 901,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 902,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 903,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 904,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 905,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 906,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 907,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 908,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 909,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 910,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 911,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 912,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 929,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 930,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 931,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 932,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 933,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 934,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 935,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 936,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 937,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 938,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 939,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 940,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 941,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 942,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 943,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 944,
+    "frakcja": "Horda",
+    "klimat": "Klasyczne fantasy",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 961,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 962,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 963,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 964,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 965,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 966,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 967,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 968,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 969,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 970,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 971,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 972,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 973,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 974,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 975,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 976,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 993,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 994,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 995,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 996,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 997,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 998,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 999,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1000,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1001,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1002,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1003,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1004,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1005,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1006,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1007,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1008,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1025,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1026,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1027,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1028,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1029,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1030,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1031,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1032,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1033,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1034,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1035,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1036,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1037,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1038,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1039,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1040,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1057,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1058,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1059,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1060,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1061,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1062,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1063,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1064,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1065,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1066,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1067,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1068,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1069,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1070,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1071,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1072,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1089,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1090,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1091,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1092,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1093,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1094,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1095,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1096,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1097,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1098,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1099,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1100,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1101,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1102,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1103,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1104,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1121,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1122,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1123,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1124,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1125,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1126,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1127,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1128,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1129,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1130,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1131,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1132,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1133,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1134,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1135,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1136,
+    "frakcja": "Horda",
+    "klimat": "Nietypowe pochodzenie",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1153,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1154,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1155,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1156,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1157,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1158,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1159,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1160,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1161,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1162,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1163,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1164,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1165,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1166,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1167,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1168,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1185,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1186,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1187,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1188,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1189,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1190,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1191,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1192,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1193,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1194,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1195,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1196,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1197,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1198,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1199,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1200,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1217,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1218,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1219,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1220,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1221,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1222,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1223,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1224,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1225,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1226,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1227,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1228,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1229,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1230,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1231,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1232,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1249,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1250,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1251,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1252,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1253,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1254,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1255,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1256,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1257,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1258,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1259,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1260,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1261,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1262,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1263,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1264,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1281,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1282,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1283,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1284,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1285,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1286,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1287,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1288,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1289,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1290,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1291,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1292,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1293,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1294,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1295,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1296,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1313,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1314,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1315,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1316,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1317,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1318,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1319,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1320,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1321,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1322,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1323,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1324,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1325,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1326,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1327,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1328,
+    "frakcja": "Horda",
+    "klimat": "Tradycja i natura",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1345,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1346,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1347,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1348,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1349,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1350,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1351,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1352,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1353,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1354,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1355,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1356,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1357,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1358,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1359,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1360,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Miasta",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1377,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1378,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1379,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1380,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1381,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1382,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1383,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1384,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1385,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1386,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1387,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1388,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1389,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1390,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1391,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1392,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Góry/lasy",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1409,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1410,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1411,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1412,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1413,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1414,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1415,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1416,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1417,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1418,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1419,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1420,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1421,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1422,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1423,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1424,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Wojownicze plemiona",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1441,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1442,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1443,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1444,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1445,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1446,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1447,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1448,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1449,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1450,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1451,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1452,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1453,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1454,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1455,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1456,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Duchowość",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1473,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1474,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1475,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1476,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1477,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1478,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1479,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1480,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1481,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1482,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1483,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1484,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1485,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1486,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1487,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1488,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Mrok/magia",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1505,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1506,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Królestwo i rycerstwo",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1507,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1508,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wynalazki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1509,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1510,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Górskie klany",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1511,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1512,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Nocne lasy",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1513,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1514,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Sztuki walki",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1515,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1516,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Światłość",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1517,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1518,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Wilkołak",
+    "liczba_form_rasowych": 2
+  },
+  {
+    "sample_id": 1519,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 1
+  },
+  {
+    "sample_id": 1520,
+    "frakcja": "Horda",
+    "klimat": "Mrok, magia, technika",
+    "motyw": "Technika/smoki",
+    "preferencja": "Smok",
+    "liczba_form_rasowych": 2
+  }
+]

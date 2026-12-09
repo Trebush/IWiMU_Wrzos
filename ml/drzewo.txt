@@ -1,0 +1,13 @@
+|--- preferencja_Królestwo i rycerstwo <= 0.50
+|   |--- preferencja_Sprytne wynalazki <= 0.50
+|   |   |--- preferencja_Nocne lasy <= 0.50
+|   |   |   |--- preferencja_Szacunek do przodków <= 0.50
+|   |   |   |   |--- class: Dracthyr
+|   |   |   |--- preferencja_Szacunek do przodków >  0.50
+|   |   |   |   |--- class: Tauren
+|   |   |--- preferencja_Nocne lasy >  0.50
+|   |   |   |--- class: Nocny Elf
+|   |--- preferencja_Sprytne wynalazki >  0.50
+|   |   |--- class: Goblin
+|--- preferencja_Królestwo i rycerstwo >  0.50
+|   |--- class: Człowiek
