@@ -1,0 +1,16 @@
+{
+  "model": "DecisionTreeClassifier",
+  "metryka_wyboru": "macro-F1",
+  "walidacja": "StratifiedGroupKFold, 5 foldów, seed=42",
+  "n_trening": 336,
+  "n_konfiguracji": 21,
+  "parametry": {
+    "drzewo__max_depth": null,
+    "drzewo__min_samples_leaf": 1
+  },
+  "f1_macro_cv": 0.9857142857142858,
+  "f1_macro_cv_sd": 0.02857142857142856,
+  "glebokosc_drzewa": 14,
+  "liczba_lisci": 15,
+  "test": "Zamknięty do Z6"
+}

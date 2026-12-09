@@ -1,0 +1,7 @@
+{
+  "klasa_dodatnia": "Pandaren",
+  "strategia": "one-vs-rest",
+  "support": 36,
+  "zbior": "trening, CV out-of-fold",
+  "auc": 1.0
+}

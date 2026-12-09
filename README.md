@@ -66,3 +66,7 @@ Po dodaniu U1–U16 każda klasa ma 24–72 różne wektory pięciu wejść, co 
 Drzewo CART z kryterium Gini, głębokością 4 i 5 liśćmi uzyskało zgodność 132/336 (39,29%) na treningu. To wynik dopasowania na danych użytych do uczenia. Model jest zbyt płytki, aby rozróżnić wszystkie 14 klas. Większy zbiór spełnia wymóg liczebności, ale sam nie usuwa ograniczenia głębokości. Zbiór testowy pozostaje zamknięty do Z6.
 
 Etykiety nadał system regułowy, dlatego porównanie mierzy odtwarzanie jego decyzji. Ocena trafności zaleceń WoW wymaga niezależnych etykiet eksperta. Wykres wyuczonego drzewa znajduje się w `ml/drzewo.png`.
+
+## Uzasadnienie wyboru
+
+Do strojenia modelu zastosowano GridSearchCV oraz pięciokrotną walidację krzyżową StratifiedGroupKFold. Spośród 21 konfiguracji wybrano drzewo z parametrami max_depth=None oraz min_samples_leaf=1, ponieważ uzyskało najwyższą wartość macro-F1 = 1,0000. Płytsze drzewa osiągały gorsze wyniki, co wskazywało na niedouczenie. Wybrany model ma rzeczywistą głębokość 14 i 15 liści. 

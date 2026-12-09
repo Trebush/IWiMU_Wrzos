@@ -1,0 +1,15 @@
+﻿klasa_prawdziwa,Człowiek,Dracthyr,Draenei,Gnom,Goblin,Krasnolud,Krwawy Elf,Nieumarły,Nocny Elf,Ork,Pandaren,Tauren,Troll,Worgen
+Człowiek,24,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dracthyr,0,36,0,0,0,0,0,0,0,0,0,0,0,0
+Draenei,0,0,12,0,0,0,0,0,0,0,0,0,0,0
+Gnom,0,0,0,24,0,0,0,0,0,0,0,0,0,0
+Goblin,0,0,0,0,24,0,0,0,0,0,0,0,0,0
+Krasnolud,0,0,0,0,0,24,0,0,0,0,0,0,0,0
+Krwawy Elf,0,0,0,0,0,0,24,0,0,0,0,0,0,0
+Nieumarły,0,0,0,0,0,0,0,24,0,0,0,0,0,0
+Nocny Elf,0,0,0,0,0,0,0,0,24,0,0,0,0,0
+Ork,0,0,0,0,0,0,0,0,0,24,0,0,0,0
+Pandaren,0,0,0,0,0,0,0,0,0,0,36,0,0,0
+Tauren,0,0,0,0,0,0,0,0,0,0,0,24,0,0
+Troll,0,0,0,0,0,0,0,0,0,0,0,0,24,0
+Worgen,0,0,0,0,0,0,0,0,0,0,0,0,0,12
